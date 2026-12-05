@@ -299,6 +299,32 @@
       ]
     },
     {
+      "id": "participatory-narrative-inquiry",
+      "title": "Participatory Narrative Inquiry",
+      "version": "0.1.0",
+      "status": "draft",
+      "summary": "People share experiences, interpret their own stories, work together with permitted accounts, and return what they learn to their community.",
+      "license": "CC-BY-SA-4.0",
+      "runtime": {
+        "artifact": "chain"
+      },
+      "roles_count": 1,
+      "stages_count": 3,
+      "has_evals": true,
+      "source_method": "Participatory Narrative Inquiry as described by Cynthia F. Kurtz",
+      "source_rights": {
+        "class": "open-licensed",
+        "source_licence": "CC-BY-SA-4.0",
+        "note": "Fourth-edition text. Storytellers determine the permitted uses of their own contributions."
+      },
+      "tags": [
+        "participatory-narrative-inquiry",
+        "stories",
+        "sensemaking",
+        "chain"
+      ]
+    },
+    {
       "id": "proposal-forming",
       "title": "Proposal Forming",
       "version": "0.1.0",

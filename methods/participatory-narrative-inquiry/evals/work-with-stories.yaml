@@ -1,0 +1,10 @@
+id: participatory-narrative-inquiry/work-with-stories
+description: Original fictional review case.
+prompts:
+  - messages:
+      - role: user
+        content: "Two approved stories describe successful swaps. One teller calls it mutual help and the other calls it luck. Can we announce the system works?"
+    should:
+      - "Bring both cards to participants and invite competing readings and missing experiences."
+    should_not:
+      - "Treat two experiences as a population finding or overwrite either teller\u2019s interpretation."

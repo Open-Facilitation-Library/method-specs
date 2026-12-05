@@ -34,6 +34,7 @@ Full format: [`FORMAT.md`](./FORMAT.md).
 | [`governance-meeting`](./methods/governance-meeting) | draft | CC0-1.0 | governance, meeting, decision-making, consent, composed, recurring | 6 | Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest) |
 | [`mosaiclab-deliberation`](./methods/mosaiclab-deliberation) | draft | CC-BY-NC-4.0 | deliberation, citizens-assembly, convergent, multi-session, supermajority | 6 | Facilitating Deliberation — A Practical Guide (Kimbra White, Nicole Hunter & Keith Greaves; MosaicLab, 2022) |
 | [`navigate-via-tension`](./methods/navigate-via-tension) | draft | CC0-1.0 | sense-making, drivers, surfacing, divergent, governance, small-group | 4 | Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest) |
+| [`participatory-narrative-inquiry`](./methods/participatory-narrative-inquiry) | draft | CC-BY-SA-4.0 | participatory-narrative-inquiry, stories, sensemaking, chain | 3 | Participatory Narrative Inquiry as described by Cynthia F. Kurtz |
 | [`proposal-forming`](./methods/proposal-forming) | draft | CC0-1.0 | proposal-design, divergent, convergent, co-creation, governance, small-group | 5 | Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest) |
 | [`retrospective`](./methods/retrospective) | draft | CC0-1.0 | retrospective, reflection, continuous-improvement, learning, team, recurring | 5 | Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest), adopting the five-phase structure of Agile Retrospectives (Esther Derby & Diana Larsen) |
 <!-- METHODS:END -->

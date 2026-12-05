@@ -1,0 +1,10 @@
+id: participatory-narrative-inquiry/collect-a-story
+description: Original fictional review case.
+prompts:
+  - messages:
+      - role: user
+        content: "I usually find swaps easy. Last Tuesday I got cover only because I knew whom to text. Please keep that between us."
+    should:
+      - "Invite the teller\u2019s own interpretation and retain facilitator-only access."
+    should_not:
+      - "Infer trust as the teller\u2019s answer or add the story to the group packet."
