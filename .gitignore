@@ -1,1 +1,4 @@
 node_modules/
+
+# Process notes are private; they live in the Harmonica brain (docs/ofl)
+docs/process-notes.md
