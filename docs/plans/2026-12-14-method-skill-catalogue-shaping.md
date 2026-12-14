@@ -95,7 +95,7 @@ Status: requirements set 2026-12-14. Catalogue shape B selected 2026-12-14. Navi
 
 ## Decisions
 
-**Catalogue: B, a separate catalogue repo (selected 2026-12-14).** A and B both passed the fit check. B keeps generated folders out of a repo whose contributors fork and edit specs, so nobody edits a skill that will be overwritten. It costs a second repo and a deploy key, a setup Impact to Funding already runs. Still to decide: the catalogue repo's name, and whether it is created before the generator exists.
+**Catalogue: B, a separate catalogue repo (selected 2026-12-14).** A and B both passed the fit check. B keeps generated folders out of a repo whose contributors fork and edit specs, so nobody edits a skill that will be overwritten. It costs a second repo and a deploy key, a setup Impact to Funding already runs. The catalogue repo is [`Open-Facilitation-Library/method-skills`](https://github.com/Open-Facilitation-Library/method-skills), created 2026-12-14 with only a README, so the name and deploy key can be set up before the generator exists.
 
 **Navigator: N2 is the lean, not yet confirmed.** The overlay is the only hand-written part, and it holds only Navigator's own judgement. It needs confirming that the delegation fields stay in Navigator rather than in the spec format.
 
