@@ -1,17 +1,18 @@
 # Runtime adapter — build handoff
 
-**Status (2026-06-13): brainstormed + designed.** The adapter is an MCP tool,
-`install_method_spec`, built in the **harmonica-mcp** repo — *not* a CLI in this
-repo (the original plan). The v1 template API is shipped, so
-`POST/PATCH /api/v1/templates` accept chain templates in production
-(app.harmonica.chat).
+**Status (checked 2026-12-14): shipped.** The adapter is the MCP tool
+`install_method_spec` in the **harmonica-mcp** repo. It was merged in
+harmonica-mcp PR #3 (`85ce59c`, 2026-06-14) and is live in the Harmonica MCP
+server. It takes the full `method.md` text, has a `dry_run` preview, can update an
+existing template, and accepts building-block specs through `components` for stages
+that use `uses:`. Chain templates need a paid Harmonica account.
 
-**Authoritative design — read this; it supersedes the detail below:**
-`harmonica-mcp/docs/plans/2026-06-13-install-method-spec-tool-design.md`
-([GitHub](https://github.com/harmonicabot/harmonica-mcp/blob/master/docs/plans/2026-06-13-install-method-spec-tool-design.md))
+The rest of this document is the original build handoff from 2026-06-13, kept as a
+record of the design. Where it differs from the tool, the tool and its design doc
+win: `harmonica-mcp/docs/plans/2026-06-13-install-method-spec-tool-design.md`
+([GitHub](https://github.com/harmonicabot/harmonica-mcp/blob/master/docs/plans/2026-06-13-install-method-spec-tool-design.md)).
 
-**Next step:** implementation plan via `superpowers:writing-plans`, then build in
-harmonica-mcp. Do not jump to code.
+The generated method skills (method-specs#58) install specs through this tool.
 
 ## What it is (per the design)
 
