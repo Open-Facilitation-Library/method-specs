@@ -28,7 +28,7 @@ Status: requirements set 2026-12-14. Catalogue shape B selected 2026-12-14. Navi
 | R2 | Only specs that pass the public gate (allowed licence, no `hold`, rights not `proprietary`) are published or used by Navigator, never staging. Generated output carries the spec's licence and attribution, including share-alike and non-commercial terms | Must-have |
 | R3 | People install one method at a time, from where they already install skills (Claude Code marketplace, claude.ai plugins, the skills CLI), without pulling in every method | Must-have |
 | R4 | Each skill states plainly that it is a draft spec, which evals cover it, and that an adaptation is untested unless evals say otherwise | Must-have |
-| R5 | The skill guides an agent to run or adapt the method in conversation, and to install it on Harmonica when the person has the Harmonica connector | Must-have |
+| R5 | The skill guides an agent to run or adapt the method in conversation, and to install it on Harmonica when the person has the Harmonica connector. The spec is the source. The skill and the Harmonica template are two outputs with different jobs: the skill helps one person in their own AI chat, and the template runs the multi-participant session in Harmonica | Must-have |
 | R6 | Navigator stays private and conversation-first: no catalogue listing, no shared hosted reasoning, methods used only as library data | Must-have |
 | R7 | When Navigator recommends a method that has a published skill, it names that skill so the organizer can install it | Nice-to-have |
 | R8 | Navigator's method entries keep the card fields its search filters and delegation guidance depend on | Must-have |
@@ -82,7 +82,7 @@ Status: requirements set 2026-12-14. Catalogue shape B selected 2026-12-14. Navi
 | R2 | Only specs that pass the public gate are published or used by Navigator, never staging. Generated output carries the spec's licence and attribution | Must-have | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | R3 | People install one method at a time, from where they already install skills, without pulling in every method | Must-have | ✅ | ✅ | ❌ | — | — | — |
 | R4 | Each skill states plainly that it is a draft spec, which evals cover it, and that an adaptation is untested unless evals say otherwise | Must-have | ✅ | ✅ | ✅ | — | — | — |
-| R5 | The skill guides an agent to run or adapt the method in conversation, and to install it on Harmonica when the person has the Harmonica connector | Must-have | ✅ | ✅ | ✅ | — | — | — |
+| R5 | The skill guides an agent to run or adapt the method in conversation, and to install it on Harmonica when the person has the Harmonica connector. The spec is the source. The skill and the Harmonica template are two outputs with different jobs: the skill helps one person in their own AI chat, and the template runs the multi-participant session in Harmonica | Must-have | ✅ | ✅ | ✅ | — | — | — |
 | R6 | Navigator stays private and conversation-first | Must-have | — | — | — | ✅ | ✅ | ✅ |
 | R7 | When Navigator recommends a method that has a published skill, it names that skill | Nice-to-have | — | — | — | ✅ | ✅ | ✅ |
 | R8 | Navigator's method entries keep the card fields its search filters and delegation guidance depend on | Must-have | — | — | — | ❌ | ✅ | ✅ |
@@ -99,7 +99,73 @@ Status: requirements set 2026-12-14. Catalogue shape B selected 2026-12-14. Navi
 
 **Navigator: N2 is the lean, not yet confirmed.** The overlay is the only hand-written part, and it holds only Navigator's own judgement. It needs confirming that the delegation fields stay in Navigator rather than in the spec format.
 
+## Detail B: concrete affordances
+
+The tables are the source of truth. Existing pieces are marked "existing"; everything else is new.
+
+### Places
+
+| # | Place | Description |
+|---|-------|-------------|
+| P1 | method-specs pull request | A contributor changes a spec and sees CI checks |
+| P2 | method-specs publish run | GitHub Actions run after a merge to `main` |
+| P3 | method-skills on GitHub | The public catalogue repo: README and marketplace listing |
+| P4 | Agent host, installing | Claude Code `/plugin`, claude.ai "Add from a repository", or the skills CLI |
+| P5 | Agent conversation | A person uses one installed method skill in their own chat |
+| P6 | Harmonica | The installed chain template, ready to run a session (existing) |
+
+### UI affordances
+
+| # | Place | Affordance | Control | Wires Out | Returns To |
+|---|-------|------------|---------|-----------|------------|
+| U1 | P1 | `skills` check on the PR: the generator builds every publishable spec without error | render | — | — |
+| U2 | P2 | Publish run summary: specs built, commit pushed to method-skills | render | — | — |
+| U3 | P3 | README table: one row per method with its licence and status | render | — | — |
+| U4 | P4 | One plugin listing per method (`ofl-<id>`) | render | — | — |
+| U5 | P4 | Install one method | click / command | → S5 | — |
+| U6 | P5 | Skill loads when the person names the method or its purpose | trigger | → N10 | — |
+| U7 | P5 | Status line: draft spec, which stages have evals, adaptation untested | render | — | — |
+| U8 | P5 | Guidance to run or adapt the method in the chat, stage by stage | render | — | — |
+| U9 | P5 | Licence and attribution, with a link to the spec in the registry | render | — | — |
+| U10 | P5 | Harmonica dry-run preview of the chain template | render | — | — |
+| U11 | P5 | Person confirms the install | confirm | → N11 | — |
+| U12 | P6 | The chain template in the person's Harmonica account (existing) | render | — | — |
+
+### Code affordances
+
+| # | Place | Component | Affordance | Control | Wires Out | Returns To |
+|---|-------|-----------|------------|---------|-----------|------------|
+| N1 | P1, P2 | method-specs `scripts/lib` | `listPublishableSpecs()`: walk `methods/`, `parseFrontmatter` and `publishGuard` (both existing) | call | → N12 | → N7 |
+| N2 | P1, P2 | method-specs `scripts/lib` | `renderSkill(spec)`: write `SKILL.md` from the template and bundle `method.md`, `LICENSE`, `NOTICE`, `SOURCES.md` | call | → S2 | → N7 |
+| N3 | P1, P2 | method-specs `scripts/lib` | `evalCoverage(spec)`: which stages have an `evals/<stage>.yaml` | call | — | → N2 |
+| N4 | P1, P2 | method-specs `scripts/lib` | `renderPlugin(spec)`: `plugin.json` with name `ofl-<id>`, the spec's version and licence | call | → S2 | → N7 |
+| N5 | P1, P2 | method-specs `scripts/lib` | `renderMarketplace(specs)`: one relative-path entry per plugin | call | → S2 | → N7 |
+| N6 | P1, P2 | method-specs `scripts/lib` | `renderCatalogueReadme(specs)`: the README table | call | → S2 | → N7 |
+| N7 | P1, P2 | method-specs `scripts/` | `generate-skills.mjs`: runs N1–N6 and writes `SOURCE.json` (registry commit). `--check` builds without writing | call | → N1, → N2, → N4, → N5, → N6 | → U1, → N8 |
+| N8 | P2 | method-specs workflow | `publish-skills.yml` on push to `main`: runs N7, checks out method-skills with the deploy key, replaces its contents, commits with the source commit in the message, pushes | observe | → N7, → S3 | → U2 |
+| N9 | P3 | method-skills workflow | `verify.yml`: every plugin folder has a marketplace entry and a licence, and `SOURCE.json` names a commit on method-specs `main` | observe | — | → U3 |
+| N10 | P5 | generated skill | Agent reads the bundled `method.md` when guiding or installing | call | → N11 | → U7, → U8, → U9 |
+| N11 | P5 | Harmonica MCP | `install_method_spec` (existing): `dry_run` first, then install | call | → S6 | → U10, → U12 |
+| N12 | P1, P2 | method-specs `scripts/lib` | Refuse a spec with `uses:` until composition is supported, naming the spec | conditional | — | → U1, → U2 |
+
+### Data stores
+
+| # | Place | Store | Description |
+|---|-------|-------|-------------|
+| S1 | P1 | `methods/<id>/` | Spec, evals, `LICENSE`, `NOTICE`, `SOURCES.md` (existing). Read by N1–N4 |
+| S2 | P2 | `build/method-skills/` | Generated catalogue, built in CI and not committed to method-specs. Read by N8 |
+| S3 | P3 | method-skills repo | `plugins/<id>/` (plugin.json and `skills/<id>/` with the bundled files), `.claude-plugin/marketplace.json`, `README.md`, `SOURCE.json`. Read by U3, U4, N9 |
+| S4 | P2 | Deploy key | Write deploy key on method-skills, private half in the method-specs Actions secret `METHOD_SKILLS_DEPLOY_KEY`. Read by N8 |
+| S5 | P4 | Installed plugin | One method's plugin in the person's host. Read by U6 |
+| S6 | P6 | Harmonica chain template | Created by N11 (existing). Read by U12 |
+
+### Notes
+
+- Each plugin uses a relative-path source inside method-skills. claude.ai's GitHub-synced marketplaces reject npm and archive sources, which Impact to Funding found in December 2026.
+- The plugin name `ofl-<id>` keeps method skills apart from other plugins in a person's list. The skill itself is named after the method, so people find it by the method's name.
+- N8 replaces the whole catalogue on each run, so a spec that stops passing the gate disappears from the catalogue at the next publish.
+- The registry CI (`registry.yml`) runs `generate-skills.mjs --check` on every pull request, so a spec that would break generation fails before merge.
+
 ## Next
 
-- Breadboard B: the generator, the skill template, the CI push, and the catalogue's marketplace and drift check.
-- Slice it and write the build brief.
+- Slice Detail B and write the build brief.
