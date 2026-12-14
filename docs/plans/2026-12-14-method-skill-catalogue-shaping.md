@@ -9,7 +9,7 @@ Shapes two decisions together:
 - [method-specs#58](https://github.com/Open-Facilitation-Library/method-specs/issues/58): publish each public method spec as its own installable agent skill.
 - [navigator#16](https://github.com/Open-Facilitation-Library/navigator/issues/16): decide how Navigator's library relates to the method-spec registry.
 
-Status: requirements set 2026-12-14. Shape not yet selected.
+Status: requirements set 2026-12-14. Catalogue shape B selected 2026-12-14. Navigator's source (N2 leaning) still to confirm.
 
 ## What we found
 
@@ -93,8 +93,13 @@ Status: requirements set 2026-12-14. Shape not yet selected.
 - N1 fails R8: `purposes`, `format` and `durationMinutes` could live in a spec, but `owner`, `ai`, `people`, `authority` and `reviewPoint` are Navigator's delegation judgement about a card, not facts about a method. They don't belong in a registry spec. This reading comes from Navigator's project guidance and hasn't been confirmed with the Navigator team.
 - N3 fails R1: it would add 12 hand-written copies.
 
-## Open decision
+## Decisions
 
-**A or B.** Both pass. B keeps generated folders out of a repo whose contributors fork and edit specs, so nobody edits a skill that will be overwritten. A avoids a second repo and a deploy key. Impact to Funding chose a separate repo for a reason that doesn't apply here (OpenCode loads every `SKILL.md` in a repo). Here the deciding question is whether generated output belongs beside hand-edited specs.
+**Catalogue: B, a separate catalogue repo (selected 2026-12-14).** A and B both passed the fit check. B keeps generated folders out of a repo whose contributors fork and edit specs, so nobody edits a skill that will be overwritten. It costs a second repo and a deploy key, a setup Impact to Funding already runs. Still to decide: the catalogue repo's name, and whether it is created before the generator exists.
 
-**N2** is the lean for Navigator. The overlay is the only hand-written part, and it holds only Navigator's own judgement.
+**Navigator: N2 is the lean, not yet confirmed.** The overlay is the only hand-written part, and it holds only Navigator's own judgement. It needs confirming that the delegation fields stay in Navigator rather than in the spec format.
+
+## Next
+
+- Breadboard B: the generator, the skill template, the CI push, and the catalogue's marketplace and drift check.
+- Slice it and write the build brief.
