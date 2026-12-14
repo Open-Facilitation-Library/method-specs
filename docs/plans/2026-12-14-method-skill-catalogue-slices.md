@@ -18,7 +18,7 @@ Slices of Detail B in [the shaping doc](2026-12-14-method-skill-catalogue-shapin
 | # | Component | Affordance | Control | Wires Out | Returns To |
 |---|-----------|------------|---------|-----------|------------|
 | N1 | `scripts/lib` | `listPublishableSpecs()` | call | → N12 | → N7 |
-| N12 | `scripts/lib` | Refuse a spec with `uses:`, naming it | conditional | — | → U1 |
+| N12 | generator and `scripts/lib` | Exclude composed specs from the catalogue, naming them; refuse direct rendering | conditional | — | → U1 |
 | N2 | `scripts/lib` | `renderSkill(spec)` | call | → S2 | → N7 |
 | N3 | `scripts/lib` | `evalCoverage(spec)` | call | — | → N2 |
 | N4 | `scripts/lib` | `renderPlugin(spec)` | call | → S2 | → N7 |
@@ -30,6 +30,8 @@ Slices of Detail B in [the shaping doc](2026-12-14-method-skill-catalogue-shapin
 | U9 | generated skill | Licence and attribution | render | — | — |
 
 `renderMarketplace`, the catalogue README and `SOURCE.json` wait for V3. Nothing is pushed anywhere in V1.
+
+Artem amended V1/V2 on 14 December 2026: generate 11 plugins from the 12 publishable specs, explicitly excluding Governance Meeting because it uses three other protocols. The component methods remain available individually. No composition expansion or bundling is included.
 
 ## V2: Install on Harmonica from the skill
 

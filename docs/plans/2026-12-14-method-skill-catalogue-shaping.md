@@ -17,7 +17,7 @@ Status: requirements set 2026-12-14. Catalogue shape B selected 2026-12-14. Navi
 - **The two formats differ.** A Navigator library card carries selection and delegation fields: `purposes`, `format`, `durationMinutes`, `owner`, `audience`, `ai`, `people`, `authority`, `reviewPoint`. A method spec carries `stages`, `roles`, prompts and evals, and has none of those fields.
 - **All 12 public specs pass the publish gate, and all are `status: draft`.** Nine are CC0. `business-model-canvas` and `collective-narrative-harvest` are CC-BY-SA-4.0, and `mosaiclab-deliberation` is CC-BY-NC-4.0. Anything generated from those three inherits share-alike or non-commercial terms, including a Navigator card.
 - **The Harmonica install route exists.** The Harmonica MCP server exposes `install_method_spec`. It takes the full `method.md` text, has a `dry_run` preview, and installs a chain template. Chain templates need a paid Harmonica account. `docs/runtime-adapter-handoff.md` still describes the tool as "designed", which is out of date.
-- **No public spec composes another (`uses:`).** A generated skill can bundle only its own spec for now. The generator must handle `uses:` before the first composed spec goes public, because `install_method_spec` fails without the components.
+- **Governance Meeting composes three other specs (`uses:`).** The original review missed this. A standalone skill would need its component protocols too. On 14 December 2026 Artem selected explicit exclusion of composed methods for V1/V2: generate the other 11 plugins, report Governance Meeting's exclusion, and keep direct rendering of composed specs refused. The 12-spec public registry and its rights gate are unchanged; composition support remains future work.
 
 ## Requirements (R)
 
@@ -146,7 +146,7 @@ The tables are the source of truth. Existing pieces are marked "existing"; every
 | N9 | P3 | method-skills workflow | `verify.yml`: every plugin folder has a marketplace entry and a licence, and `SOURCE.json` names a commit on method-specs `main` | observe | — | → U3 |
 | N10 | P5 | generated skill | Agent reads the bundled `method.md` when guiding or installing | call | → N11 | → U7, → U8, → U9 |
 | N11 | P5 | Harmonica MCP | `install_method_spec` (existing): `dry_run` first, then install | call | → S6 | → U10, → U12 |
-| N12 | P1, P2 | method-specs `scripts/lib` | Refuse a spec with `uses:` until composition is supported, naming the spec | conditional | — | → U1, → U2 |
+| N12 | P1, P2 | generator and method-specs `scripts/lib` | Exclude composed specs from the catalogue, naming them; refuse direct rendering until composition is supported | conditional | — | → U1, → U2 |
 
 ### Data stores
 
