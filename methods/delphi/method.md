@@ -1,9 +1,13 @@
 ---
 id: delphi
 title: Delphi
-version: 0.2.0
+version: 0.2.1
 status: draft
 summary: A panel of experts answers the same question in independent rounds, seeing only an anonymised summary of the group between rounds, so judgements converge on their merits rather than on who argued hardest.
+when_to_use: >-
+  evidence alone cannot settle a question and you need experts to reconsider
+  independent judgements over several rounds using anonymised group feedback,
+  while retaining disagreement.
 source_method: The Delphi method, developed at the RAND Corporation in the 1950s (Norman Dalkey and Olaf Helmer)
 license: CC0-1.0
 attribution: "The Delphi method was developed at the RAND Corporation in the 1950s by Norman Dalkey, Olaf Helmer and colleagues. The method is generic and unowned; this spec is an independent rendering for AI-assisted facilitation, dedicated to the public domain under CC0."

@@ -1,9 +1,13 @@
 ---
 id: appreciative-inquiry
 title: Appreciative Inquiry
-version: 0.1.0
+version: 0.1.1
 status: draft
 summary: A strengths-based inquiry chain that moves a group through the 5-D cycle — affirmative topic, discovery of the positive core, a shared dream, design propositions, and committed action — so change grows from what already gives the group life.
+when_to_use: >-
+  a team or community wants to shape change by exploring its strongest
+  experiences, imagining a shared future, and choosing contributions that build
+  on those strengths.
 source_method: Appreciative Inquiry (David Cooperrider & Suresh Srivastva, Case Western Reserve University, 1987)
 license: CC0-1.0
 attribution: "Method originated by David Cooperrider & Suresh Srivastva (Case Western Reserve University, 1987). This spec is an independent OFL rendering grounded in public sources, dedicated to the public domain under CC0."

@@ -1,9 +1,13 @@
 ---
 id: after-action-review
 title: After-action review
-version: 0.1.0
+version: 0.1.1
 status: draft
 summary: People involved in a bounded action compare its intended and actual results, examine why events unfolded as they did, and agree what to sustain or change in the next attempt.
+when_to_use: >-
+  a team has completed a bounded event, exercise, or project phase and needs to
+  compare intended results with what happened, examine why, and choose what to
+  sustain or change.
 source_method: After-action review (AAR), developed in the U.S. Army and subsequently adapted for civilian organizational learning
 license: CC0-1.0
 attribution: "The after-action review originated in the U.S. Army. This independent OFL rendering for AI-assisted group facilitation draws on Department of the Army TC 7-0.1, After Action Reviews (13 February 2025). Its prompts and eval blueprints are original OFL wording, dedicated under CC0. No source organization has reviewed or endorsed this adaptation."

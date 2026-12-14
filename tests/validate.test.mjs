@@ -49,6 +49,14 @@ describe('validateSpec', () => {
     expect(errors).toEqual([]);
   });
 
+  it('accepts optional when_to_use guidance', () => {
+    expect(run(good({ when_to_use: 'a team wants to learn from a completed activity.' })).errors).toEqual([]);
+  });
+
+  it.each(['', '   ', null, 42, [], {}].map((value) => [value]))('rejects empty or non-text when_to_use: %j', (when_to_use) => {
+    expect(run(good({ when_to_use })).errors).toContain('when_to_use, if present, must be a non-empty string');
+  });
+
   it('flags a missing required field', () => {
     const g = good();
     delete g.fm.summary;

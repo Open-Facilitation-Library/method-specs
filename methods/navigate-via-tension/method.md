@@ -1,9 +1,12 @@
 ---
 id: navigate-via-tension
 title: Navigate via Tension
-version: 0.1.0
+version: 0.1.1
 status: draft
 summary: People surface the tensions they feel in relation to the organization, investigate what sits behind each one, and name the ones that point to a real driver worth responding to.
+when_to_use: >-
+  a team senses friction or unmet needs but has not yet named the underlying
+  situation, and needs to identify what merits action and who should respond.
 source_method: Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest)
 license: CC0-1.0
 attribution: "Navigate via Tension is a pattern from Sociocracy 3.0 by Bernhard Bockelbrink, Liliana David and James Priest (sociocracy30.org), published under CC BY-SA 4.0. This spec is an independent rendering of the process for AI-assisted facilitation, written from the public pattern and dedicated to the public domain under CC0; the S3 authors are credited as originators of the method."

@@ -112,13 +112,33 @@ describe('method-skill catalogue', () => {
     const [spec] = listPublishableSpecs(path.join(root, 'methods'));
     expect(renderSkill(spec)).toContain('Evals cover these stages: none.');
     expect(() => renderSkill({ ...spec, fm: { ...spec.fm, summary: 'Long description. '.repeat(100) } })).toThrow(/under 1,024/);
+    expect(() => renderSkill({ ...spec, fm: { ...spec.fm, when_to_use: 'A long use case. '.repeat(100) } })).toThrow(/under 1,024/);
+  });
+
+  it('uses explicit selection guidance in discovery and keeps older specs usable', () => {
+    const root = registry();
+    fixture(root, 'with-guidance', { when_to_use: 'a team needs to compare experience before choosing its next experiment.' });
+    fixture(root, 'without-guidance');
+    const specs = listPublishableSpecs(path.join(root, 'methods'));
+    const guided = specs.find((spec) => spec.fm.id === 'with-guidance');
+    const legacy = specs.find((spec) => spec.fm.id === 'without-guidance');
+    const description = parseFrontmatter(renderSkill(guided)).frontmatter.description;
+    expect(description).toContain(`Use when ${guided.fm.when_to_use}`);
+    expect(description).toContain(guided.fm.title);
+    expect(description).toContain(guided.fm.summary);
+    const fallback = parseFrontmatter(renderSkill(legacy)).frontmatter.description;
+    expect(fallback).toContain(`Use when someone asks for ${legacy.fm.title}`);
+    expect(fallback).not.toContain('undefined');
   });
 
   it('renders every non-composed public spec, including single-session phase specs', () => {
     for (const spec of listPublishableSpecs().filter((s) => !s.fm.stages.some((stage) => 'uses' in stage))) {
       const skill = renderSkill(spec);
+      expect(typeof spec.fm.when_to_use).toBe('string');
+      expect(spec.fm.when_to_use.trim()).not.toBe('');
       expect(skill).not.toContain('undefined');
       expect(parseFrontmatter(skill).frontmatter.name).toBe(spec.fm.id);
+      expect(parseFrontmatter(skill).frontmatter.description).toContain(spec.fm.when_to_use);
       expect(skill).toContain(spec.fm.license);
       expect(skill).toContain(spec.fm.summary);
     }
@@ -145,11 +165,18 @@ describe('method-skill catalogue', () => {
     expect(unlabelledRole).toContain('Spec roles: participant.');
   });
 
-  it('refuses a bundled symlink instead of copying another file', () => {
+  it('refuses a bundled symlink instead of copying another file', ({ skip }) => {
     const root = registry(), dir = fixture(root, 'linked-source');
     fs.writeFileSync(path.join(root, 'outside-source'), 'Outside the method folder');
     fs.unlinkSync(path.join(dir, 'SOURCES.md'));
-    fs.symlinkSync(path.join(root, 'outside-source'), path.join(dir, 'SOURCES.md'));
+    try {
+      fs.symlinkSync(path.join(root, 'outside-source'), path.join(dir, 'SOURCES.md'));
+    } catch (error) {
+      if (['EPERM', 'EACCES', 'ENOSYS', 'ENOTSUP'].includes(error.code)) {
+        return skip(`Symlink creation is unavailable on this system (${error.code})`);
+      }
+      throw error;
+    }
     expect(run(root).status).not.toBe(0);
     expect(fs.existsSync(path.join(root, 'build'))).toBe(false);
   });
@@ -192,7 +219,7 @@ describe('method-skill catalogue', () => {
     });
   });
 
-  it('copies source and optional rights files byte-for-byte and removes stale output', () => {
+  it('preserves LF source and optional rights files and removes stale output', () => {
     const root = registry(), licensed = fixture(root, 'licensed'), plain = fixture(root, 'plain');
     fs.writeFileSync(path.join(licensed, 'LICENSE'), 'Licence text\n');
     fs.writeFileSync(path.join(licensed, 'NOTICE'), 'Attribution notice\n');
@@ -211,6 +238,27 @@ describe('method-skill catalogue', () => {
     fixture(root, 'licensed', { hold: 'Now held' });
     expect(run(root).status).toBe(0);
     expect(fs.existsSync(path.join(root, 'build/method-skills/plugins/ofl-licensed'))).toBe(false);
+  });
+
+  it('normalizes CRLF bundle sources to the same LF output without changing inputs', () => {
+    const root = registry(), dir = fixture(root, 'line-endings');
+    fs.writeFileSync(path.join(dir, 'LICENSE'), 'Licence text\nSecond line\n');
+    fs.writeFileSync(path.join(dir, 'NOTICE'), 'Attribution notice\nSecond line\n');
+    const files = ['method.md', 'SOURCES.md', 'LICENSE', 'NOTICE'];
+    const original = Object.fromEntries(files.map((file) => [file, fs.readFileSync(path.join(dir, file), 'utf8')]));
+    expect(run(root).status).toBe(0);
+    const out = path.join(root, 'build');
+    const lfBuild = snapshot(out);
+    for (const file of files) {
+      fs.writeFileSync(path.join(dir, file), original[file].replace(/\n/g, '\r\n'));
+    }
+    expect(run(root).status).toBe(0);
+    expect(snapshot(out)).toEqual(lfBuild);
+    expect(run(root, '--check').status).toBe(0);
+    expect(snapshot(out)).toEqual(lfBuild);
+    for (const file of files) {
+      expect(fs.readFileSync(path.join(dir, file), 'utf8')).toBe(original[file].replace(/\n/g, '\r\n'));
+    }
   });
 
   it('is deterministic, emits LF and makes --check leave the registry untouched', () => {

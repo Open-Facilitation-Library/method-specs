@@ -1,9 +1,13 @@
 ---
 id: retrospective
 title: Retrospective
-version: 0.1.0
+version: 0.1.1
 status: draft
 summary: A team sets aside regular time to look back over a period of work, make sense of what happened, and decide a small number of concrete improvements to try next.
+when_to_use: >-
+  a team wants to reflect on a recurring period of work, understand patterns in
+  what happened, and choose a few concrete improvements or experiments for its
+  next cycle.
 source_method: Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest), adopting the five-phase structure of Agile Retrospectives (Esther Derby & Diana Larsen)
 license: CC0-1.0
 attribution: "Retrospective is a pattern in Sociocracy 3.0 by Bernhard Bockelbrink, Liliana David and James Priest (sociocracy30.org, CC BY-SA 4.0), which adopts the five-phase retrospective structure of Esther Derby and Diana Larsen (Agile Retrospectives, 2006). This spec is an independent rendering for AI-assisted facilitation, written from the public sources and dedicated to the public domain under CC0; the originators are credited above."

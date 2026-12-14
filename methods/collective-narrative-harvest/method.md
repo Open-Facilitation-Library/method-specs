@@ -1,9 +1,13 @@
 ---
 id: collective-narrative-harvest
 title: Collective Narrative Methodology harvest
-version: 0.1.0
+version: 0.1.1
 status: draft
 summary: Produce a traceable collective narrative from contextual group reports and bounded individual additions.
+when_to_use: >-
+  people need a traceable account of their conversation for an agreed audience,
+  built from contextual group reports and individual additions with a human
+  steward handling source checks and corrections.
 source_method: Collective Narrative Methodology (Evolutionary Futures Lab)
 license: CC-BY-SA-4.0
 attribution: Adapted from Evolutionary Futures Lab by OFL contributors. See NOTICE and SOURCES.md.

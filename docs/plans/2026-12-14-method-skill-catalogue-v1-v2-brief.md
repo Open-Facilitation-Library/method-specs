@@ -29,8 +29,8 @@ V1 and V2 build and check this locally. Publishing to `Open-Facilitation-Library
 build/method-skills/plugins/ofl-<id>/
   .claude-plugin/plugin.json
   skills/<id>/SKILL.md
-  skills/<id>/method.md          copied unchanged
-  skills/<id>/SOURCES.md         copied unchanged
+  skills/<id>/method.md          source text, normalized to LF
+  skills/<id>/SOURCES.md         source text, normalized to LF
   skills/<id>/LICENSE            only if the spec has one
   skills/<id>/NOTICE             only if the spec has one
 ```
@@ -51,6 +51,8 @@ Generated from the spec. Write it for an agent reading it, in plain sentences.
 - `name`: the spec `id`
 - `description`: in the words someone would use to ask for it. The method's title, what it is for (from `summary`), and when to use it. Under 1,024 characters. Example shape: "Run or adapt a Delphi panel: experts answer the same question in independent rounds and see only an anonymised summary between rounds. Use when someone wants a forecast or expert judgement that converges on merit, or names the Delphi method. Can install it as a Harmonica session."
 
+Use the optional `when_to_use` frontmatter string for the use-case guidance; all 11 supported specs declare it. Older specs remain valid without it and fall back to discovery by method name and summary. This field was added following review of the first V1/V2 implementation.
+
 **Body, in this order:**
 
 1. **What this is.** Title, `summary`, and `source_method`. Then the status line (R4): "This is a draft method spec (`status: <status>`). Evals cover these stages: <list>, or none. An adaptation of it is untested unless its evals say otherwise." Take the stage list from `evalCoverage`: a stage counts as covered when `evals/<stage-id>.yaml` exists.
@@ -68,7 +70,7 @@ Don't copy the stage prompts into `SKILL.md`. They stay in the bundled `method.m
 
 - Output is generated. Nobody edits it, and the build overwrites it.
 - Deterministic output: the same specs give byte-identical files. No timestamps in generated files.
-- Write files with LF line endings.
+- Write every bundled file with LF line endings, including source/provenance/licence/notice text read from CRLF checkouts. Preserve all other text and leave source files unchanged.
 - Don't put a Harmonica tracker ticket ID in any tracked file. The `docs-branch-links` CI rejects it.
 - Plain ESM, Node 20, `js-yaml` (already a dependency). No new dependencies unless unavoidable.
 
@@ -80,6 +82,8 @@ Don't copy the stage prompts into `SKILL.md`. They stay in the bundled `method.m
 - `renderSkill` for `delphi`: frontmatter `name` is `delphi`, the description is under 1,024 characters, the status line names all three Delphi stages as covered, the Harmonica section says `dry_run` comes first, and the licence section quotes the attribution.
 - `renderSkill` for `business-model-canvas` includes the share-alike sentence. For `mosaiclab-deliberation` it includes the non-commercial sentence.
 - Specs with `LICENSE` and `NOTICE` get them copied. Specs without them get no empty files.
+- CRLF source files produce the same LF bundles as LF source files; input files are unchanged. The symlink-refusal test skips only when the host cannot create symlinks, rather than requiring Windows Developer Mode or admin privileges.
+- Optional `when_to_use` is validated as a non-empty string, appears in the index when declared, and supplies skill discovery guidance. Older specs still render; the complete description stays under 1,024 characters.
 - Running the generator twice gives identical output.
 
 Run `npm test`, `npm run validate`, `npm run check`, `npm run guard` and `npm run skills:check` before pushing.

@@ -20,6 +20,10 @@ export function validateSpec(fm, bodyStageIds, ctx) {
     }
   }
 
+  if ('when_to_use' in fm && (typeof fm.when_to_use !== 'string' || fm.when_to_use.trim() === '')) {
+    errors.push('when_to_use, if present, must be a non-empty string');
+  }
+
   const artifact = fm.runtime && fm.runtime.artifact;
   if (typeof artifact !== 'string' || artifact.trim() === '') {
     errors.push('missing required field: runtime.artifact');

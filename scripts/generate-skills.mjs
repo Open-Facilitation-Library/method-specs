@@ -20,7 +20,7 @@ function bundle(spec) {
     if (!fs.existsSync(source) || !fs.lstatSync(source).isFile()) {
       throw new Error(`${spec.fm.id}: ${file} must exist as a regular file`);
     }
-    files[prefix + file] = fs.readFileSync(source);
+    files[prefix + file] = fs.readFileSync(source, 'utf8');
   }
   return { name: `ofl-${spec.fm.id}`, files };
 }
@@ -51,7 +51,8 @@ try {
     for (const [name, content] of Object.entries(plugin.files)) {
       const file = path.join(output, 'plugins', plugin.name, name);
       fs.mkdirSync(path.dirname(file), { recursive: true });
-      fs.writeFileSync(file, content);
+      // Keep source text intact apart from checkout-dependent line endings.
+      fs.writeFileSync(file, content.replace(/\r\n?/g, '\n'));
     }
   }
   console.log(`${check ? 'checked' : 'generated'} ${plugins.length} method plugins${check ? ' (temporary build; repository output unchanged)' : ' in build/method-skills/plugins/'}`);

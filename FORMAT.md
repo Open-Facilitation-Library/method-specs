@@ -19,6 +19,7 @@ methods/<method-id>/
 |---|---|
 | `id`, `title`, `version`, `status` | identity + `draft` / `tested` / `stable` |
 | `summary` | one-line description |
+| `when_to_use` | optional non-empty string describing the situation or need the method fits, in the words someone would use to ask for help; selection guidance rather than a second summary |
 | `source_method` | the originating method/framework, if adapted |
 | `license`, `attribution` | per-spec licence + required credit |
 | `runtime.reference`, `runtime.artifact` | reference runtime (`harmonica`) + artifact type (`chain` / `single`) |
@@ -30,6 +31,16 @@ methods/<method-id>/
 | `composes[]` | optional; building-block specs this one is built from (`id` or `id@version`). See [Composition](#composition). |
 | `source_rights` | optional but expected wherever `source_method` is set; the rights position of the **method**, not of this spec's text. See [Source rights](#source-rights). |
 | `hold` | optional; a non-empty reason string. Presence keeps the spec out of the public repo (it lives in the private staging repo until cleared). |
+
+`when_to_use` completes the phrase "Use when …". Describe the task or situation, including material boundaries, without promising outcomes or implying the draft has been tested. For example:
+
+```yaml
+when_to_use: >-
+  a team wants to learn from a completed event by comparing what it intended
+  with what happened and agreeing improvements for next time.
+```
+
+Omitting it remains valid. The index includes it when declared; generated skills use it in their discovery description, falling back to the method name and summary for older specs. It does not change runtime wiring, maturity, or evaluation evidence.
 
 `context_mode` is one of `none` / `previous_summary` / `all_summaries` — how much prior-stage context carries into a stage (Harmonica's terms). It describes context *within* one run; there is no value for reading a previous run of the same method.
 

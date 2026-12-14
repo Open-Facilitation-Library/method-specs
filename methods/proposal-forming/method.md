@@ -1,9 +1,12 @@
 ---
 id: proposal-forming
 title: Proposal Forming
-version: 0.1.0
+version: 0.1.1
 status: draft
 summary: A group designs a proposal to fulfil a purpose through a structured divergent-then-convergent sequence — understand the driver, gather constraints and resources, surface requirements, generate ideas, and have a small group tune them into one coherent draft.
+when_to_use: >-
+  a group has agreed on a need it can address but has no workable proposal yet,
+  and wants to gather requirements and ideas before drafting one together.
 source_method: Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest)
 license: CC0-1.0
 attribution: "Proposal Forming is a pattern from Sociocracy 3.0 by Bernhard Bockelbrink, Liliana David and James Priest (sociocracy30.org), published under CC BY-SA 4.0. This spec is an independent rendering of the process for AI-assisted facilitation, written from the public pattern and dedicated to the public domain under CC0; the S3 authors are credited as originators of the method."

@@ -36,7 +36,10 @@ export function renderSkill(spec) {
   if (fm.stages?.some((stage) => stage && Object.hasOwn(stage, 'uses'))) {
     throw new Error(`${fm.id}: composition (uses:) is not supported yet`);
   }
-  const description = `Use when someone asks for ${fm.title} or help with a task it addresses: ${fm.summary} Can guide the method in this chat or install it as a Harmonica session.`;
+  const useCase = fm.when_to_use
+    ? `Use when ${fm.when_to_use.trim()}`
+    : `Use when someone asks for ${fm.title}.`;
+  const description = `Run or adapt ${fm.title}: ${fm.summary} ${useCase} Can guide the method in this chat or install it as a Harmonica session.`;
   if (description.length >= 1024) throw new Error(`${fm.id}: skill description must be under 1,024 characters`);
   const frontmatter = yaml.dump({ name: fm.id, description }, { lineWidth: -1, noRefs: true });
   const contexts = {
