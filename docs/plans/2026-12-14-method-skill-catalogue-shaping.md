@@ -168,4 +168,5 @@ The tables are the source of truth. Existing pieces are marked "existing"; every
 
 ## Next
 
-- Slice Detail B and write the build brief.
+- Slices: [2026-12-14-method-skill-catalogue-slices.md](2026-12-14-method-skill-catalogue-slices.md).
+- Build brief for V1 and V2: [2026-12-14-method-skill-catalogue-v1-v2-brief.md](2026-12-14-method-skill-catalogue-v1-v2-brief.md).
