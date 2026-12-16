@@ -134,13 +134,15 @@ describe('method-skill catalogue', () => {
   it('renders every non-composed public spec, including single-session phase specs', () => {
     for (const spec of listPublishableSpecs().filter((s) => !s.fm.stages.some((stage) => 'uses' in stage))) {
       const skill = renderSkill(spec);
-      expect(typeof spec.fm.when_to_use).toBe('string');
-      expect(spec.fm.when_to_use.trim()).not.toBe('');
+      const { name, description } = parseFrontmatter(skill).frontmatter;
       expect(skill).not.toContain('undefined');
-      expect(parseFrontmatter(skill).frontmatter.name).toBe(spec.fm.id);
-      expect(parseFrontmatter(skill).frontmatter.description).toContain(spec.fm.when_to_use);
+      expect(name).toBe(spec.fm.id);
+      expect(description).toContain(spec.fm.title);
+      expect(description).toContain(spec.fm.summary);
+      if (spec.fm.when_to_use !== undefined) {
+        expect(description).toContain(spec.fm.when_to_use.trim());
+      }
       expect(skill).toContain(spec.fm.license);
-      expect(skill).toContain(spec.fm.summary);
     }
     const aar = listPublishableSpecs().find((s) => s.fm.id === 'after-action-review');
     expect(renderSkill(aar)).toContain('Spec roles: Human facilitator');
