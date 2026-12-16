@@ -22,11 +22,11 @@ roles:
   - { slug: facilitator, label: Facilitator }
   - { slug: participant, label: Participant }
 stages:
-  - { id: confirm-purpose, title: Confirm the purpose, output: a clear, shared driver and requirement the group agrees it is here to fulfil }
-  - { id: understand-and-gather, title: Understand the purpose and gather information, output: shared understanding of the situation plus the constraints, resources, and context that bound the design }
-  - { id: surface-requirements, title: Surface requirements through generative questions, output: open questions sorted into essential, desirable, and maybe-later requirements the proposal should meet }
-  - { id: collect-ideas, title: Collect ideas, output: a wide, un-judged pool of ideas for how to fulfil the purpose }
-  - { id: draft-proposal, title: Tune a coherent proposal, output: one coherent draft proposal, ready to take to a consent decision }
+  - { id: confirm-purpose, title: Confirm the purpose, output: "a clear, shared driver and requirement the group agrees it is here to fulfil" }
+  - { id: understand-and-gather, title: Understand the purpose and gather information, output: "shared understanding of the situation plus the constraints, resources, and context that bound the design" }
+  - { id: surface-requirements, title: Surface requirements through generative questions, output: "open questions sorted into essential, desirable, and maybe-later requirements the proposal should meet" }
+  - { id: collect-ideas, title: Collect ideas, output: "a wide, un-judged pool of ideas for how to fulfil the purpose" }
+  - { id: draft-proposal, title: Tune a coherent proposal, output: "one coherent draft proposal, ready to take to a consent decision" }
 evals: ./evals
 tags: [proposal-design, divergent, convergent, co-creation, governance, small-group]
 ---

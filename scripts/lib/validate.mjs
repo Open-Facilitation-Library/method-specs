@@ -7,6 +7,13 @@ const SEMVER = /^\d+\.\d+\.\d+(-[0-9A-Za-z.]+)?$/;
 const STATUSES = new Set(['draft', 'tested', 'stable']);
 const ARTIFACTS = new Set(['chain', 'single']);
 
+// In a YAML flow mapping, an unquoted comma can turn prose into a null-valued key.
+export function stageFieldErrors(stage) {
+  return Object.keys(stage).filter((key) => stage[key] === null).map((key) =>
+    `stage "${stage.id}" has a field with no value ("${key}"). Quote inline text containing commas or omit unused fields.`,
+  );
+}
+
 // Pure format-correctness check. fs work is done by the caller and passed via ctx:
 //   ctx = { dirName, evalsPresent: bool, presentEvalStages: Set<string> }
 // Cross-method id uniqueness is the caller's job (it sees all specs).
@@ -65,6 +72,7 @@ export function validateSpec(fm, bodyStageIds, ctx) {
         return;
       }
       if (!KEBAB.test(sid)) errors.push(`stage id must be kebab-case (got "${sid}")`);
+      errors.push(...stageFieldErrors(s));
       if (seen.has(sid)) errors.push(`duplicate stage id: ${sid}`);
       seen.add(sid);
       if (!bodyStageIds.includes(sid)) {

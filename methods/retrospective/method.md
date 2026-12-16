@@ -23,11 +23,11 @@ roles:
   - { slug: facilitator, label: Facilitator }
   - { slug: participant, label: Participant }
 stages:
-  - { id: set-the-stage, title: Set the stage, output: everyone present and oriented to the period and focus, with a frank but safe tone established }
-  - { id: gather-data, title: Gather data, output: a shared, concrete picture of what happened over the period, facts and feelings both }
-  - { id: generate-insights, title: Generate insights, output: patterns and root causes the group draws from the data, beyond the surface events }
-  - { id: decide-what-to-do, title: Decide what to do, output: a small number of concrete, owned improvements or experiments to try next }
-  - { id: close, title: Close the retrospective, output: appreciations, confirmed actions, and a clean close }
+  - { id: set-the-stage, title: Set the stage, output: "everyone present and oriented to the period and focus, with a frank but safe tone established" }
+  - { id: gather-data, title: Gather data, output: "a shared, concrete picture of what happened over the period, facts and feelings both" }
+  - { id: generate-insights, title: Generate insights, output: "patterns and root causes the group draws from the data, beyond the surface events" }
+  - { id: decide-what-to-do, title: Decide what to do, output: "a small number of concrete, owned improvements or experiments to try next" }
+  - { id: close, title: Close the retrospective, output: "appreciations, confirmed actions, and a clean close" }
 evals: ./evals
 tags: [retrospective, reflection, continuous-improvement, learning, team, recurring]
 ---

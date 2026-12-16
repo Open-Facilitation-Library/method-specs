@@ -3,6 +3,7 @@ import path from 'node:path';
 import yaml from 'js-yaml';
 import { parseFrontmatter } from './parseFrontmatter.mjs';
 import { publishGuard } from './publishGuard.mjs';
+import { stageFieldErrors } from './validate.mjs';
 import { listMethodDirs, registryRoot } from './walk.mjs';
 
 const specUrl = (id) => `https://github.com/Open-Facilitation-Library/method-specs/tree/main/methods/${id}`;
@@ -48,6 +49,8 @@ export function renderSkill(spec) {
     all_summaries: 'Carry in summaries from all earlier stages.',
   };
   const stages = fm.stages.map((stage) => {
+    const errors = stageFieldErrors(stage);
+    if (errors.length) throw new Error(`${fm.id}: ${errors.join(' ')}`);
     const context = stage.context_mode === undefined
       ? 'No per-stage summary handoff is declared in the frontmatter; follow the bundled protocol for the context this stage needs.'
       : contexts[stage.context_mode];

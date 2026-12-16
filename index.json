@@ -214,7 +214,7 @@
     {
       "id": "governance-meeting",
       "title": "Governance Meeting",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "draft",
       "summary": "A regular, facilitated meeting where a team governs its own work — opening together, surfacing what needs deciding, forming proposals, and deciding by consent — assembled from the Sociocracy 3.0 building blocks.",
       "license": "CC0-1.0",

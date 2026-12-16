@@ -24,10 +24,10 @@ roles:
   - { slug: participant, label: Participant }
 stages:
   - { id: consent-to-driver, title: Consent to the driver, output: a clear-enough driver and requirement the group agrees is theirs to act on }
-  - { id: present-and-understand, title: Present and understand the proposal, output: a proposal everyone understands as written, with clarifying questions answered }
-  - { id: brief-response, title: Brief response round, output: each person's first reaction to the proposal, surfacing early concerns and possible objections }
-  - { id: surface-and-resolve-objections, title: Surface and resolve objections, output: a proposal with no remaining qualified objections, amended where objections were integrated }
-  - { id: adopt-and-record-concerns, title: Adopt, and record concerns, output: an adopted agreement with a review date, and any concerns recorded for that review }
+  - { id: present-and-understand, title: Present and understand the proposal, output: "a proposal everyone understands as written, with clarifying questions answered" }
+  - { id: brief-response, title: Brief response round, output: "each person's first reaction to the proposal, surfacing early concerns and possible objections" }
+  - { id: surface-and-resolve-objections, title: Surface and resolve objections, output: "a proposal with no remaining qualified objections, amended where objections were integrated" }
+  - { id: adopt-and-record-concerns, title: "Adopt, and record concerns", output: "an adopted agreement with a review date, and any concerns recorded for that review" }
 evals: ./evals
 tags: [decision-making, consent, convergent, governance, objections, small-group]
 ---

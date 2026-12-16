@@ -24,7 +24,7 @@ roles:
   - { slug: participant, label: Participant }
 stages:
   - { id: open-the-question, title: Open the question, output: a live question the group has begun to own }
-  - { id: welcome-and-reflect, title: Welcome and reflect each contribution, output: contributions drawn out, reflected back, and charted to the four boards }
+  - { id: welcome-and-reflect, title: Welcome and reflect each contribution, output: "contributions drawn out, reflected back, and charted to the four boards" }
   - { id: stay-in-the-groan-zone, title: Stay in the groan zone, output: divergence and conflict held without premature resolution }
   - { id: harvest-the-shift, title: Harvest the shift, output: emergent shared understanding and the choices the group created }
 evals: ./evals

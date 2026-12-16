@@ -22,9 +22,9 @@ roles:
   - { slug: facilitator, label: Facilitator }
   - { slug: participant, label: Participant }
 stages:
-  - { id: notice-tension, title: Notice the tension, output: each person's named tension, a felt dissonance between what they see and what they would prefer }
-  - { id: understand-the-situation, title: Understand the situation, output: the situation behind each tension, with any that dissolve on inspection set aside }
-  - { id: name-the-driver, title: Name the driver, output: tensions that pass the value/waste/harm test, named as organizational drivers }
+  - { id: notice-tension, title: Notice the tension, output: "each person's named tension, a felt dissonance between what they see and what they would prefer" }
+  - { id: understand-the-situation, title: Understand the situation, output: "the situation behind each tension, with any that dissolve on inspection set aside" }
+  - { id: name-the-driver, title: Name the driver, output: "tensions that pass the value/waste/harm test, named as organizational drivers" }
   - { id: route-the-driver, title: Route the driver, output: each named driver marked as this group's to act on or passed to where it belongs }
 evals: ./evals
 tags: [sense-making, drivers, surfacing, divergent, governance, small-group]

@@ -197,6 +197,7 @@ describe('method-skill catalogue', () => {
     expect(skill).toContain('## Stage: round-1-elicit');
     expect(skill).toContain('Panelist');
     expect(skill).toContain(spec.fm.stages[0].output);
+    expect(skill).toContain("Produces: the panel's convergence, with residual disagreement recorded rather than resolved.");
     expect(skill).toContain('own earlier answers');
     expect(skill.indexOf('dry_run: true')).toBeLessThan(skill.indexOf('person confirms'));
     expect(skill).toContain('default (private)');
@@ -276,6 +277,15 @@ describe('method-skill catalogue', () => {
     expect(run(root, '--check').status).toBe(0);
     expect(snapshot(out)).toEqual(first);
     for (const content of Object.values(first)) expect(Buffer.from(content, 'base64').toString()).not.toContain('\r');
+  });
+
+  it('refuses to build a truncated output even when validation is run separately', () => {
+    const root = registry();
+    fixture(root, 'broken', { stages: [{ id: 'one', output: 'a decision', 'with review date': null }] });
+    const result = run(root);
+    expect(result.status).not.toBe(0);
+    expect(result.stderr).toMatch(/broken.*one.*with review date.*comma/);
+    expect(fs.existsSync(path.join(root, 'build'))).toBe(false);
   });
 
   it('fails check on a missing required bundle file without creating output', () => {

@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { validateSpec } from '../scripts/lib/validate.mjs';
+import { parseFrontmatter } from '../scripts/lib/parseFrontmatter.mjs';
 
 function good(overrides = {}) {
   return {
@@ -22,6 +23,18 @@ function good(overrides = {}) {
 const run = (g) => validateSpec(g.fm, g.body, g.ctx);
 
 describe('validateSpec', () => {
+  it('flags comma fragments in inline stage titles and outputs, but accepts quoted text', () => {
+    const stages = (fields) => parseFrontmatter(
+      `---\nstages:\n  - { id: one, ${fields} }\n  - { id: two }\n---\n`,
+    ).frontmatter.stages;
+    const broken = stages('title: Adopt, record concerns, output: decision, with review date');
+    const errors = run(good({ stages: broken })).errors;
+    expect(errors).toContainEqual(expect.stringMatching(/one.*record concerns.*comma/));
+    expect(errors).toContainEqual(expect.stringMatching(/one.*with review date.*comma/));
+    const quoted = stages('title: "Adopt, record concerns", output: "decision, with review date"');
+    expect(run(good({ stages: quoted })).errors).toEqual([]);
+  });
+
   it('rejects an unrecognised source-rights class', () => {
     const { errors } = run(good({ source_rights: { class: 'free-ish' } }));
     expect(errors).toContainEqual(expect.stringMatching(/source_rights.class must be one of/));

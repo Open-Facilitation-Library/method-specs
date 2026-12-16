@@ -57,6 +57,17 @@ Memory can make an earlier stage's promise untrue. A stage that tells participan
 - A shared building block keeps its own wording for methods without memory. The method that turns memory on overrides the disclosure in its own stage text.
 - A stage that `uses` a building block may not set `individual_memory` itself; set it on the block's own stage. A composing stage expands into several runtime steps, and the field would be ambiguous across them. The validator rejects it.
 
+### Commas in stage text
+
+In an inline YAML mapping (`{ ... }`), quote any title or output containing a comma.
+Otherwise YAML can silently turn the rest of the sentence into a separate field.
+Validation and skill generation reject null-valued stage fields. Omit unused optional fields.
+
+```yaml
+stages:
+  - { id: close, title: "Decide, then review", output: "an agreement, with a review date" }
+```
+
 ## Body
 
 One `## Stage: <id>` section per stage; the id matches a frontmatter `stages[].id`. Each section carries:
