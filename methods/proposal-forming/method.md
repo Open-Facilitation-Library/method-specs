@@ -1,9 +1,12 @@
 ---
 id: proposal-forming
 title: Proposal Forming
-version: 0.1.0
+version: 0.1.1
 status: draft
 summary: A group designs a proposal to fulfil a purpose through a structured divergent-then-convergent sequence — understand the driver, gather constraints and resources, surface requirements, generate ideas, and have a small group tune them into one coherent draft.
+when_to_use: >-
+  a group has agreed on a need it can address but has no workable proposal yet,
+  and wants to gather requirements and ideas before drafting one together.
 source_method: Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest)
 license: CC0-1.0
 attribution: "Proposal Forming is a pattern from Sociocracy 3.0 by Bernhard Bockelbrink, Liliana David and James Priest (sociocracy30.org), published under CC BY-SA 4.0. This spec is an independent rendering of the process for AI-assisted facilitation, written from the public pattern and dedicated to the public domain under CC0; the S3 authors are credited as originators of the method."
@@ -19,11 +22,11 @@ roles:
   - { slug: facilitator, label: Facilitator }
   - { slug: participant, label: Participant }
 stages:
-  - { id: confirm-purpose, title: Confirm the purpose, output: a clear, shared driver and requirement the group agrees it is here to fulfil }
-  - { id: understand-and-gather, title: Understand the purpose and gather information, output: shared understanding of the situation plus the constraints, resources, and context that bound the design }
-  - { id: surface-requirements, title: Surface requirements through generative questions, output: open questions sorted into essential, desirable, and maybe-later requirements the proposal should meet }
-  - { id: collect-ideas, title: Collect ideas, output: a wide, un-judged pool of ideas for how to fulfil the purpose }
-  - { id: draft-proposal, title: Tune a coherent proposal, output: one coherent draft proposal, ready to take to a consent decision }
+  - { id: confirm-purpose, title: Confirm the purpose, output: "a clear, shared driver and requirement the group agrees it is here to fulfil" }
+  - { id: understand-and-gather, title: Understand the purpose and gather information, output: "shared understanding of the situation plus the constraints, resources, and context that bound the design" }
+  - { id: surface-requirements, title: Surface requirements through generative questions, output: "open questions sorted into essential, desirable, and maybe-later requirements the proposal should meet" }
+  - { id: collect-ideas, title: Collect ideas, output: "a wide, un-judged pool of ideas for how to fulfil the purpose" }
+  - { id: draft-proposal, title: Tune a coherent proposal, output: "one coherent draft proposal, ready to take to a consent decision" }
 evals: ./evals
 tags: [proposal-design, divergent, convergent, co-creation, governance, small-group]
 ---

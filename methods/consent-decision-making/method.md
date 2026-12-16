@@ -1,9 +1,13 @@
 ---
 id: consent-decision-making
 title: Consent Decision-Making
-version: 0.1.0
+version: 0.1.1
 status: draft
 summary: A group decides on a proposal by intentionally seeking objections, integrating only the arguments that qualify, and adopting what is good enough for now and safe enough to try until the next review.
+when_to_use: >-
+  a group has a concrete proposal within its authority and needs to test and
+  integrate objections before deciding whether it is safe enough to try and
+  review.
 source_method: Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest)
 license: CC0-1.0
 attribution: "Consent Decision-Making is a pattern from Sociocracy 3.0 by Bernhard Bockelbrink, Liliana David and James Priest (sociocracy30.org), published under CC BY-SA 4.0. This spec is an independent rendering of the process for AI-assisted facilitation, written from the public pattern and dedicated to the public domain under CC0; the S3 authors are credited as originators of the method."
@@ -20,10 +24,10 @@ roles:
   - { slug: participant, label: Participant }
 stages:
   - { id: consent-to-driver, title: Consent to the driver, output: a clear-enough driver and requirement the group agrees is theirs to act on }
-  - { id: present-and-understand, title: Present and understand the proposal, output: a proposal everyone understands as written, with clarifying questions answered }
-  - { id: brief-response, title: Brief response round, output: each person's first reaction to the proposal, surfacing early concerns and possible objections }
-  - { id: surface-and-resolve-objections, title: Surface and resolve objections, output: a proposal with no remaining qualified objections, amended where objections were integrated }
-  - { id: adopt-and-record-concerns, title: Adopt, and record concerns, output: an adopted agreement with a review date, and any concerns recorded for that review }
+  - { id: present-and-understand, title: Present and understand the proposal, output: "a proposal everyone understands as written, with clarifying questions answered" }
+  - { id: brief-response, title: Brief response round, output: "each person's first reaction to the proposal, surfacing early concerns and possible objections" }
+  - { id: surface-and-resolve-objections, title: Surface and resolve objections, output: "a proposal with no remaining qualified objections, amended where objections were integrated" }
+  - { id: adopt-and-record-concerns, title: "Adopt, and record concerns", output: "an adopted agreement with a review date, and any concerns recorded for that review" }
 evals: ./evals
 tags: [decision-making, consent, convergent, governance, objections, small-group]
 ---

@@ -7,6 +7,13 @@ const SEMVER = /^\d+\.\d+\.\d+(-[0-9A-Za-z.]+)?$/;
 const STATUSES = new Set(['draft', 'tested', 'stable']);
 const ARTIFACTS = new Set(['chain', 'single']);
 
+// In a YAML flow mapping, an unquoted comma can turn prose into a null-valued key.
+export function stageFieldErrors(stage) {
+  return Object.keys(stage).filter((key) => stage[key] === null).map((key) =>
+    `stage "${stage.id}" has a field with no value ("${key}"). Quote inline text containing commas or omit unused fields.`,
+  );
+}
+
 // Pure format-correctness check. fs work is done by the caller and passed via ctx:
 //   ctx = { dirName, evalsPresent: bool, presentEvalStages: Set<string> }
 // Cross-method id uniqueness is the caller's job (it sees all specs).
@@ -18,6 +25,10 @@ export function validateSpec(fm, bodyStageIds, ctx) {
     if (typeof fm[f] !== 'string' || fm[f].trim() === '') {
       errors.push(`missing or empty required field: ${f}`);
     }
+  }
+
+  if ('when_to_use' in fm && (typeof fm.when_to_use !== 'string' || fm.when_to_use.trim() === '')) {
+    errors.push('when_to_use, if present, must be a non-empty string');
   }
 
   const artifact = fm.runtime && fm.runtime.artifact;
@@ -61,6 +72,7 @@ export function validateSpec(fm, bodyStageIds, ctx) {
         return;
       }
       if (!KEBAB.test(sid)) errors.push(`stage id must be kebab-case (got "${sid}")`);
+      errors.push(...stageFieldErrors(s));
       if (seen.has(sid)) errors.push(`duplicate stage id: ${sid}`);
       seen.add(sid);
       if (!bodyStageIds.includes(sid)) {

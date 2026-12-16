@@ -16,3 +16,4 @@ jobs:
       - run: npm run validate
       - run: npm run check
       - run: npm run guard
+      - run: npm run skills:check

@@ -27,6 +27,7 @@ export function buildIndexJson(specs) {
         stages_count: Array.isArray(fm.stages) ? fm.stages.length : 0,
         has_evals,
       };
+      if (fm.when_to_use != null) entry.when_to_use = fm.when_to_use;
       if (fm.source_method != null) entry.source_method = fm.source_method;
       if (fm.source_rights != null) entry.source_rights = fm.source_rights;
       if (Array.isArray(fm.lenses) && fm.lenses.length) entry.lenses = fm.lenses;

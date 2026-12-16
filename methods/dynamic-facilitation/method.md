@@ -1,9 +1,13 @@
 ---
 id: dynamic-facilitation
 title: Dynamic Facilitation
-version: 0.1.0
+version: 0.1.1
 status: draft
 summary: A facilitator draws out and reflects every contribution onto four shared boards (problem statements, solutions, concerns, data), so a group reaches breakthroughs by choice-creating rather than by forced agreement.
+when_to_use: >-
+  a group faces a complex or polarised question with no clear path forward and
+  has time to explore contrasting views, reframe the problem, and create new
+  possibilities.
 source_method: Dynamic Facilitation (Jim Rough, Center for Wise Democracy)
 license: CC0-1.0
 attribution: "Method originated by Jim Rough / Center for Wise Democracy (wisedemocracy.org). This spec is an independent rendering grounded in public sources and the OFL benchmark session, dedicated to the public domain under CC0."
@@ -20,7 +24,7 @@ roles:
   - { slug: participant, label: Participant }
 stages:
   - { id: open-the-question, title: Open the question, output: a live question the group has begun to own }
-  - { id: welcome-and-reflect, title: Welcome and reflect each contribution, output: contributions drawn out, reflected back, and charted to the four boards }
+  - { id: welcome-and-reflect, title: Welcome and reflect each contribution, output: "contributions drawn out, reflected back, and charted to the four boards" }
   - { id: stay-in-the-groan-zone, title: Stay in the groan zone, output: divergence and conflict held without premature resolution }
   - { id: harvest-the-shift, title: Harvest the shift, output: emergent shared understanding and the choices the group created }
 evals: ./evals

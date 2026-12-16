@@ -4,7 +4,7 @@
     {
       "id": "after-action-review",
       "title": "After-action review",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "draft",
       "summary": "People involved in a bounded action compare its intended and actual results, examine why events unfolded as they did, and agree what to sustain or change in the next attempt.",
       "license": "CC0-1.0",
@@ -14,6 +14,7 @@
       "roles_count": 3,
       "stages_count": 6,
       "has_evals": true,
+      "when_to_use": "a team has completed a bounded event, exercise, or project phase and needs to compare intended results with what happened, examine why, and choose what to sustain or change.",
       "source_method": "After-action review (AAR), developed in the U.S. Army and subsequently adapted for civilian organizational learning",
       "source_rights": {
         "class": "public-domain",
@@ -32,7 +33,7 @@
     {
       "id": "appreciative-inquiry",
       "title": "Appreciative Inquiry",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "draft",
       "summary": "A strengths-based inquiry chain that moves a group through the 5-D cycle — affirmative topic, discovery of the positive core, a shared dream, design propositions, and committed action — so change grows from what already gives the group life.",
       "license": "CC0-1.0",
@@ -42,6 +43,7 @@
       "roles_count": 1,
       "stages_count": 5,
       "has_evals": true,
+      "when_to_use": "a team or community wants to shape change by exploring its strongest experiences, imagining a shared future, and choosing contributions that build on those strengths.",
       "source_method": "Appreciative Inquiry (David Cooperrider & Suresh Srivastva, Case Western Reserve University, 1987)",
       "source_rights": {
         "class": "public-domain",
@@ -60,7 +62,7 @@
     {
       "id": "business-model-canvas",
       "title": "Business Model Canvas",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "draft",
       "summary": "Build and challenge a shared account of how one business model creates, delivers, and captures value through nine connected blocks, then identify assumptions to investigate.",
       "license": "CC-BY-SA-4.0",
@@ -70,6 +72,7 @@
       "roles_count": 3,
       "stages_count": 3,
       "has_evals": true,
+      "when_to_use": "a group needs to describe or rethink one business model, inspect how its customers, value, delivery, and economics connect, and identify assumptions to investigate.",
       "source_method": "Business Model Canvas, Strategyzer; Alexander Osterwalder and Yves Pigneur",
       "source_rights": {
         "class": "open-licensed",
@@ -89,7 +92,7 @@
     {
       "id": "collective-narrative-harvest",
       "title": "Collective Narrative Methodology harvest",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "draft",
       "summary": "Produce a traceable collective narrative from contextual group reports and bounded individual additions.",
       "license": "CC-BY-SA-4.0",
@@ -99,6 +102,7 @@
       "roles_count": 3,
       "stages_count": 6,
       "has_evals": true,
+      "when_to_use": "people need a traceable account of their conversation for an agreed audience, built from contextual group reports and individual additions with a human steward handling source checks and corrections.",
       "source_method": "Collective Narrative Methodology (Evolutionary Futures Lab)",
       "source_rights": {
         "class": "open-licensed",
@@ -114,7 +118,7 @@
     {
       "id": "consent-decision-making",
       "title": "Consent Decision-Making",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "draft",
       "summary": "A group decides on a proposal by intentionally seeking objections, integrating only the arguments that qualify, and adopting what is good enough for now and safe enough to try until the next review.",
       "license": "CC0-1.0",
@@ -124,6 +128,7 @@
       "roles_count": 2,
       "stages_count": 5,
       "has_evals": true,
+      "when_to_use": "a group has a concrete proposal within its authority and needs to test and integrate objections before deciding whether it is safe enough to try and review.",
       "source_method": "Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest)",
       "source_rights": {
         "class": "open-licensed",
@@ -146,7 +151,7 @@
     {
       "id": "delphi",
       "title": "Delphi",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "status": "draft",
       "summary": "A panel of experts answers the same question in independent rounds, seeing only an anonymised summary of the group between rounds, so judgements converge on their merits rather than on who argued hardest.",
       "license": "CC0-1.0",
@@ -156,6 +161,7 @@
       "roles_count": 1,
       "stages_count": 3,
       "has_evals": true,
+      "when_to_use": "evidence alone cannot settle a question and you need experts to reconsider independent judgements over several rounds using anonymised group feedback, while retaining disagreement.",
       "source_method": "The Delphi method, developed at the RAND Corporation in the 1950s (Norman Dalkey and Olaf Helmer)",
       "source_rights": {
         "class": "public-domain",
@@ -174,7 +180,7 @@
     {
       "id": "dynamic-facilitation",
       "title": "Dynamic Facilitation",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "draft",
       "summary": "A facilitator draws out and reflects every contribution onto four shared boards (problem statements, solutions, concerns, data), so a group reaches breakthroughs by choice-creating rather than by forced agreement.",
       "license": "CC0-1.0",
@@ -184,6 +190,7 @@
       "roles_count": 2,
       "stages_count": 4,
       "has_evals": true,
+      "when_to_use": "a group faces a complex or polarised question with no clear path forward and has time to explore contrasting views, reframe the problem, and create new possibilities.",
       "source_method": "Dynamic Facilitation (Jim Rough, Center for Wise Democracy)",
       "source_rights": {
         "class": "public-domain",
@@ -207,7 +214,7 @@
     {
       "id": "governance-meeting",
       "title": "Governance Meeting",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "draft",
       "summary": "A regular, facilitated meeting where a team governs its own work — opening together, surfacing what needs deciding, forming proposals, and deciding by consent — assembled from the Sociocracy 3.0 building blocks.",
       "license": "CC0-1.0",
@@ -241,7 +248,7 @@
     {
       "id": "mosaiclab-deliberation",
       "title": "MosaicLab Deliberation",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "draft",
       "summary": "A facilitated citizens'-deliberation chain that takes a small mixed group from a clear remit, through making sense of balanced information, to recommendations refined to an 80% comfort threshold.",
       "license": "CC-BY-NC-4.0",
@@ -251,6 +258,7 @@
       "roles_count": 1,
       "stages_count": 6,
       "has_evals": true,
+      "when_to_use": "a small mixed group has a clear remit and balanced background information, and needs to develop recommendations together and refine them against an 80% comfort threshold.",
       "source_method": "Facilitating Deliberation — A Practical Guide (Kimbra White, Nicole Hunter & Keith Greaves; MosaicLab, 2022)",
       "source_rights": {
         "class": "open-licensed",
@@ -269,7 +277,7 @@
     {
       "id": "navigate-via-tension",
       "title": "Navigate via Tension",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "draft",
       "summary": "People surface the tensions they feel in relation to the organization, investigate what sits behind each one, and name the ones that point to a real driver worth responding to.",
       "license": "CC0-1.0",
@@ -279,6 +287,7 @@
       "roles_count": 2,
       "stages_count": 4,
       "has_evals": true,
+      "when_to_use": "a team senses friction or unmet needs but has not yet named the underlying situation, and needs to identify what merits action and who should respond.",
       "source_method": "Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest)",
       "source_rights": {
         "class": "open-licensed",
@@ -301,7 +310,7 @@
     {
       "id": "proposal-forming",
       "title": "Proposal Forming",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "draft",
       "summary": "A group designs a proposal to fulfil a purpose through a structured divergent-then-convergent sequence — understand the driver, gather constraints and resources, surface requirements, generate ideas, and have a small group tune them into one coherent draft.",
       "license": "CC0-1.0",
@@ -311,6 +320,7 @@
       "roles_count": 2,
       "stages_count": 5,
       "has_evals": true,
+      "when_to_use": "a group has agreed on a need it can address but has no workable proposal yet, and wants to gather requirements and ideas before drafting one together.",
       "source_method": "Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest)",
       "source_rights": {
         "class": "open-licensed",
@@ -333,7 +343,7 @@
     {
       "id": "retrospective",
       "title": "Retrospective",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "status": "draft",
       "summary": "A team sets aside regular time to look back over a period of work, make sense of what happened, and decide a small number of concrete improvements to try next.",
       "license": "CC0-1.0",
@@ -343,6 +353,7 @@
       "roles_count": 2,
       "stages_count": 5,
       "has_evals": true,
+      "when_to_use": "a team wants to reflect on a recurring period of work, understand patterns in what happened, and choose a few concrete improvements or experiments for its next cycle.",
       "source_method": "Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest), adopting the five-phase structure of Agile Retrospectives (Esther Derby & Diana Larsen)",
       "source_rights": {
         "class": "open-licensed",

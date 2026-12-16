@@ -1,9 +1,12 @@
 ---
 id: navigate-via-tension
 title: Navigate via Tension
-version: 0.1.0
+version: 0.1.1
 status: draft
 summary: People surface the tensions they feel in relation to the organization, investigate what sits behind each one, and name the ones that point to a real driver worth responding to.
+when_to_use: >-
+  a team senses friction or unmet needs but has not yet named the underlying
+  situation, and needs to identify what merits action and who should respond.
 source_method: Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest)
 license: CC0-1.0
 attribution: "Navigate via Tension is a pattern from Sociocracy 3.0 by Bernhard Bockelbrink, Liliana David and James Priest (sociocracy30.org), published under CC BY-SA 4.0. This spec is an independent rendering of the process for AI-assisted facilitation, written from the public pattern and dedicated to the public domain under CC0; the S3 authors are credited as originators of the method."
@@ -19,9 +22,9 @@ roles:
   - { slug: facilitator, label: Facilitator }
   - { slug: participant, label: Participant }
 stages:
-  - { id: notice-tension, title: Notice the tension, output: each person's named tension, a felt dissonance between what they see and what they would prefer }
-  - { id: understand-the-situation, title: Understand the situation, output: the situation behind each tension, with any that dissolve on inspection set aside }
-  - { id: name-the-driver, title: Name the driver, output: tensions that pass the value/waste/harm test, named as organizational drivers }
+  - { id: notice-tension, title: Notice the tension, output: "each person's named tension, a felt dissonance between what they see and what they would prefer" }
+  - { id: understand-the-situation, title: Understand the situation, output: "the situation behind each tension, with any that dissolve on inspection set aside" }
+  - { id: name-the-driver, title: Name the driver, output: "tensions that pass the value/waste/harm test, named as organizational drivers" }
   - { id: route-the-driver, title: Route the driver, output: each named driver marked as this group's to act on or passed to where it belongs }
 evals: ./evals
 tags: [sense-making, drivers, surfacing, divergent, governance, small-group]

@@ -1,7 +1,7 @@
 ---
 id: governance-meeting
 title: Governance Meeting
-version: 0.1.0
+version: 0.1.1
 status: draft
 summary: A regular, facilitated meeting where a team governs its own work — opening together, surfacing what needs deciding, forming proposals, and deciding by consent — assembled from the Sociocracy 3.0 building blocks.
 source_method: Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest)
@@ -22,11 +22,11 @@ composes:
 roles:
   - { slug: participant, label: Participant }
 stages:
-  - { id: check-in, title: Check in and attune, roles: [participant], assignment_strategy: all_participants, context_mode: none, completion: all_submitted, output: a present, attuned group and a shared sense of the meeting's purpose }
-  - { id: set-the-agenda, title: Agree what to address, roles: [participant], assignment_strategy: all_participants, context_mode: previous_summary, completion: all_submitted, output: an agreed, prioritized agenda of what this meeting will work on }
+  - { id: check-in, title: Check in and attune, roles: [participant], assignment_strategy: all_participants, context_mode: none, completion: all_submitted, output: "a present, attuned group and a shared sense of the meeting's purpose" }
+  - { id: set-the-agenda, title: Agree what to address, roles: [participant], assignment_strategy: all_participants, context_mode: previous_summary, completion: all_submitted, output: "an agreed, prioritized agenda of what this meeting will work on" }
   - { id: surface-drivers, title: Surface drivers, uses: navigate-via-tension, roles: [participant], assignment_strategy: all_participants, context_mode: previous_summary, completion: all_submitted, output: named organizational drivers for the agenda }
   - { id: form-proposal, title: Form a proposal, uses: proposal-forming, roles: [participant], assignment_strategy: all_participants, context_mode: all_summaries, completion: all_submitted, output: a coherent draft proposal for the chosen driver }
-  - { id: decide, title: Decide by consent, uses: consent-decision-making, roles: [participant], assignment_strategy: all_participants, context_mode: all_summaries, completion: all_submitted, output: adopted decisions, each with a review date }
+  - { id: decide, title: Decide by consent, uses: consent-decision-making, roles: [participant], assignment_strategy: all_participants, context_mode: all_summaries, completion: all_submitted, output: "adopted decisions, each with a review date" }
   - { id: evaluate-and-close, title: Evaluate and close, roles: [participant], assignment_strategy: all_participants, context_mode: previous_summary, completion: all_submitted, output: a short meeting evaluation and a closing check-out }
 evals: ./evals
 tags: [governance, meeting, decision-making, consent, composed, recurring]

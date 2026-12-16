@@ -40,6 +40,13 @@ describe('buildIndexJson', () => {
   it('is deterministic (no timestamp)', () => {
     expect(JSON.stringify(buildIndexJson(specs))).toBe(JSON.stringify(buildIndexJson(specs)));
   });
+
+  it('includes when_to_use only when the spec declares it', () => {
+    const when_to_use = 'a team needs to review its experience.';
+    const idx = buildIndexJson([{ ...specs[0], fm: { ...specs[0].fm, when_to_use } }, specs[1]]);
+    expect(idx.methods.find((method) => method.id === 'zeta').when_to_use).toBe(when_to_use);
+    expect(idx.methods.find((method) => method.id === 'alpha')).not.toHaveProperty('when_to_use');
+  });
 });
 
 describe('buildReadmeTable', () => {

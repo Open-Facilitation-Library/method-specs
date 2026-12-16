@@ -1,9 +1,13 @@
 ---
 id: business-model-canvas
 title: Business Model Canvas
-version: 0.1.0
+version: 0.1.1
 status: draft
 summary: Build and challenge a shared account of how one business model creates, delivers, and captures value through nine connected blocks, then identify assumptions to investigate.
+when_to_use: >-
+  a group needs to describe or rethink one business model, inspect how its
+  customers, value, delivery, and economics connect, and identify assumptions to
+  investigate.
 source_method: Business Model Canvas, Strategyzer; Alexander Osterwalder and Yves Pigneur
 license: CC-BY-SA-4.0
 attribution: "Adapted from the Business Model Canvas, © Strategyzer AG, associated with Alexander Osterwalder and Yves Pigneur. Original Canvas: https://www.strategyzer.com/library/the-business-model-canvas, licensed CC BY-SA 3.0. This OFL adaptation adds original facilitation instructions, a three-round chain with six working checkpoints, a native visual-artifact contract, evidence annotations, human review and testing handoffs, and illustrative eval blueprints under CC BY-SA 4.0. Credit Strategyzer.com visibly on every rendered canvas. No Strategyzer review or endorsement is claimed. See NOTICE and SOURCES.md."

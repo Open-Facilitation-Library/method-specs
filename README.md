@@ -54,7 +54,17 @@ not establish that the whole protocol ran faithfully.
 
 ## Running a method
 
-The reference runtime is Harmonica: a spec's frontmatter maps onto a Harmonica chain template (the field names track Harmonica's `chain_config`). An adapter reads `method.md` and installs it as a runnable chain. Adapter + public install path are in progress.
+The reference runtime is Harmonica. Its connector provides `install_method_spec` to preview and install the full `method.md` protocol. The generated skills below describe the dry-run, confirmation and private-install workflow; chain templates need a paid Harmonica account.
+
+## Generated skills
+
+Run `npm run skills` to generate one Claude Code plugin per supported method that passes the public gate, under `build/method-skills/plugins/ofl-<id>/`. Each contains one skill plus the protocol, provenance and any per-spec licence/notice files, with line endings normalized to LF and all other text preserved. Edit the source spec, never generated output: rebuilding replaces the generated catalogue. V1/V2 excludes composed `uses:` methods and reports each excluded id; direct rendering refuses them until composition is supported. Currently 12 specs pass the public gate and 11 plugins are generated: Governance Meeting is excluded because it uses three other protocols. Its component methods remain available individually.
+
+The optional [`when_to_use`](./FORMAT.md#frontmatter) field supplies discovery guidance for requests that describe a need without naming the method. All 11 supported specs declare it. Older specs remain valid without it; their skills fall back to the method name and summary.
+
+For example, load Delphi locally with `claude --plugin-dir build/method-skills/plugins/ofl-delphi`. The skill describes the spec's status and eval coverage, guides its stages, and carries its licence and attribution. Its Harmonica instructions require an `install_method_spec` dry-run preview and the person's confirmation before a private install; chain templates need a paid account and the Harmonica connector.
+
+`npm run skills:check` builds in a temporary directory and leaves repository output untouched. Registry CI runs it after the publication guard. These commands build and check locally; they do not publish a marketplace or write to the separate catalogue repository.
 
 ---
 Part of the [Open Facilitation Library](https://wiki.openfac.org). Methods are open in the sense of *not designed for one platform* — portable in principle to any capable runtime.

@@ -1,9 +1,13 @@
 ---
 id: mosaiclab-deliberation
 title: MosaicLab Deliberation
-version: 0.1.0
+version: 0.1.1
 status: draft
 summary: A facilitated citizens'-deliberation chain that takes a small mixed group from a clear remit, through making sense of balanced information, to recommendations refined to an 80% comfort threshold.
+when_to_use: >-
+  a small mixed group has a clear remit and balanced background information,
+  and needs to develop recommendations together and refine them against an 80%
+  comfort threshold.
 source_method: Facilitating Deliberation — A Practical Guide (Kimbra White, Nicole Hunter & Keith Greaves; MosaicLab, 2022)
 license: CC-BY-NC-4.0
 attribution: "Adapted from Facilitating Deliberation — A Practical Guide (MosaicLab, 2022), free to download at mosaiclab.com.au. An independent OFL encoding of the deliberative arc, licensed CC BY-NC 4.0; not endorsed by MosaicLab."
