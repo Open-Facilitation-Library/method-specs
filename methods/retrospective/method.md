@@ -1,7 +1,7 @@
 ---
 id: retrospective
-title: Retrospective
-version: 0.1.1
+title: Retrospective (S3)
+version: 0.1.2
 status: draft
 summary: A team sets aside regular time to look back over a period of work, make sense of what happened, and decide a small number of concrete improvements to try next.
 when_to_use: >-
@@ -32,7 +32,7 @@ evals: ./evals
 tags: [retrospective, reflection, continuous-improvement, learning, team, recurring]
 ---
 
-# Retrospective
+# Retrospective (S3)
 
 A Retrospective is the regular time a team takes to look back over a stretch of work, understand it together, and decide how to do better, before pressing on. Its value is not in venting or in a long list of complaints, but in turning honest reflection into a few concrete changes the team actually commits to. It runs in five phases that move from opening, through what happened and what it means, to what to do about it, and a clean close. The discipline is to spend real time understanding before deciding, and then to choose few enough improvements that they actually get done.
 

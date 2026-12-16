@@ -42,6 +42,8 @@ when_to_use: >-
 
 Omitting it remains valid. The index includes it when declared; generated skills use it in their discovery description, falling back to the method name and summary for older specs. It does not change runtime wiring, maturity, or evaluation evidence.
 
+A spec rendered from a Sociocracy 3.0 pattern ends its `title` with `(S3)`, for example `Consent Decision-Making (S3)`, and its body heading matches. The suffix credits the source; it does not claim the spec is published or endorsed by the S3 authors, and the `attribution` must still say it is an independent rendering. The `id` stays unsuffixed.
+
 `context_mode` is one of `none` / `previous_summary` / `all_summaries` — how much prior-stage context carries into a stage (Harmonica's terms). It describes context *within* one run; there is no value for reading a previous run of the same method.
 
 `custom` is **not** a valid value. It was documented here previously, but the reference runtime rejects it outright (`context_mode "custom" is not supported`), so a spec using it will not run.

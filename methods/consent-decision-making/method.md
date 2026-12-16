@@ -1,7 +1,7 @@
 ---
 id: consent-decision-making
-title: Consent Decision-Making
-version: 0.1.1
+title: Consent Decision-Making (S3)
+version: 0.1.2
 status: draft
 summary: A group decides on a proposal by intentionally seeking objections, integrating only the arguments that qualify, and adopting what is good enough for now and safe enough to try until the next review.
 when_to_use: >-
@@ -32,7 +32,7 @@ evals: ./evals
 tags: [decision-making, consent, convergent, governance, objections, small-group]
 ---
 
-# Consent Decision-Making
+# Consent Decision-Making (S3)
 
 Consent Decision-Making is a process for a group that has a concrete proposal in front of it and needs to decide together. Instead of asking for agreement or a majority, the facilitator asks a narrower question: does anyone have an objection? A proposal is adopted when it is good enough for now and safe enough to try until the next review. The group reaches that point not by talking until everyone is enthusiastic, but by deliberately seeking out the arguments that would make the proposal unsafe, integrating the ones that qualify, and letting the rest be recorded as concerns rather than blockers.
 
