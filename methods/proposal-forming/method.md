@@ -1,7 +1,7 @@
 ---
 id: proposal-forming
-title: Proposal Forming
-version: 0.1.1
+title: Proposal Forming (S3)
+version: 0.1.2
 status: draft
 summary: A group designs a proposal to fulfil a purpose through a structured divergent-then-convergent sequence — understand the driver, gather constraints and resources, surface requirements, generate ideas, and have a small group tune them into one coherent draft.
 when_to_use: >-
@@ -31,7 +31,7 @@ evals: ./evals
 tags: [proposal-design, divergent, convergent, co-creation, governance, small-group]
 ---
 
-# Proposal Forming
+# Proposal Forming (S3)
 
 Proposal Forming is a structured way for a group to design a proposal together, drawing on everyone's perspective instead of leaving it to one author. It moves through a deliberate sequence: get clear on the purpose, understand the situation and what bounds it, surface the requirements a good answer must meet, generate ideas widely, and then hand the raw material to a small group who tune it into one coherent proposal. The shape is divergent then convergent: open the field wide before narrowing it, so the proposal carries the group's collective intelligence and its sense of ownership.
 

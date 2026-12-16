@@ -1,7 +1,7 @@
 ---
 id: governance-meeting
-title: Governance Meeting
-version: 0.1.1
+title: Governance Meeting (S3)
+version: 0.1.2
 status: draft
 summary: A regular, facilitated meeting where a team governs its own work — opening together, surfacing what needs deciding, forming proposals, and deciding by consent — assembled from the Sociocracy 3.0 building blocks.
 source_method: Sociocracy 3.0 (Bernhard Bockelbrink, Liliana David, James Priest)
@@ -32,7 +32,7 @@ evals: ./evals
 tags: [governance, meeting, decision-making, consent, composed, recurring]
 ---
 
-# Governance Meeting
+# Governance Meeting (S3)
 
 A Governance Meeting is the regular, facilitated time a team sets aside to work *on* how it works, not just *in* it. Operations deliver the value; governance decides how the team operates, evaluates whether its agreements still serve, and responds to the challenges and opportunities that sit above any single task. Without a standing time for it, these decisions get crowded out by deadlines, and the unaddressed friction compounds. This method runs that meeting end to end: it opens the group, surfaces what needs deciding, forms a proposal, decides by consent, and closes, drawing the three working movements from their own building-block specs.
 

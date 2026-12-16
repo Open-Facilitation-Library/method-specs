@@ -1,7 +1,7 @@
 ---
 id: navigate-via-tension
-title: Navigate via Tension
-version: 0.1.1
+title: Navigate via Tension (S3)
+version: 0.1.2
 status: draft
 summary: People surface the tensions they feel in relation to the organization, investigate what sits behind each one, and name the ones that point to a real driver worth responding to.
 when_to_use: >-
@@ -30,7 +30,7 @@ evals: ./evals
 tags: [sense-making, drivers, surfacing, divergent, governance, small-group]
 ---
 
-# Navigate via Tension
+# Navigate via Tension (S3)
 
 Navigate via Tension is a way for a group to find what actually needs its attention, starting from what people feel rather than from a pre-set agenda. A tension is the small inner signal that something is off: a gap between what someone perceives and what they would expect or prefer. The method takes that signal seriously, investigates the situation behind it, and tests whether it points to something the organization should respond to, a "driver." Not every tension is a driver, and naming the difference is the work. What comes out is a short list of real drivers, each routed to whoever should act on it.
 
