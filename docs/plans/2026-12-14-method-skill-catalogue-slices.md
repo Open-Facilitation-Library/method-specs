@@ -53,10 +53,11 @@ V2 is instructions in the generated `SKILL.md` plus a real install check. It nee
 | N6 | `scripts/lib` | `renderCatalogueReadme(specs)` and `SOURCE.json` | call | → S2 | → N7 |
 | N8 | workflow | `publish-skills.yml` | observe | → N7, → S3 | → U2 |
 | S4 | secrets | Deploy key on method-skills, `METHOD_SKILLS_DEPLOY_KEY` on method-specs | — | — | → N8 |
+| N9 | method-skills workflow | `verify.yml`: every plugin folder has a marketplace entry and a licence, and `SOURCE.json` names a commit on method-specs `main` | observe | — | → U3 |
 | U2 | Actions | Publish run summary | render | — | — |
 | U3 | method-skills | README table | render | — | — |
 
-Needs the deploy key. Check first that the OFL organization allows deploy keys.
+Needs the deploy key, which exists since 14 December 2026. Build brief: [V3](2026-12-16-method-skill-catalogue-v3-brief.md). The plugin folders stay `plugins/ofl-<id>/`, as V1/V2 build them.
 
 ## V4: Install one method at a time, everywhere
 

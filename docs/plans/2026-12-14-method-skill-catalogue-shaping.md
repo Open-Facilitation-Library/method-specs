@@ -154,7 +154,7 @@ The tables are the source of truth. Existing pieces are marked "existing"; every
 |---|-------|-------|-------------|
 | S1 | P1 | `methods/<id>/` | Spec, evals, `LICENSE`, `NOTICE`, `SOURCES.md` (existing). Read by N1–N4 |
 | S2 | P2 | `build/method-skills/` | Generated catalogue, built in CI and not committed to method-specs. Read by N8 |
-| S3 | P3 | method-skills repo | `plugins/<id>/` (plugin.json and `skills/<id>/` with the bundled files), `.claude-plugin/marketplace.json`, `README.md`, `SOURCE.json`. Read by U3, U4, N9 |
+| S3 | P3 | method-skills repo | `plugins/ofl-<id>/` (plugin.json and `skills/<id>/` with the bundled files), `.claude-plugin/marketplace.json`, `README.md`, `SOURCE.json`. Read by U3, U4, N9 |
 | S4 | P2 | Deploy key | Write deploy key on method-skills, private half in the method-specs Actions secret `METHOD_SKILLS_DEPLOY_KEY`. Read by N8 |
 | S5 | P4 | Installed plugin | One method's plugin in the person's host. Read by U6 |
 | S6 | P6 | Harmonica chain template | Created by N11 (existing). Read by U12 |
