@@ -47,6 +47,34 @@ Inspect how each relevant requirement survives:
 Record the chosen arrangement and any material alternative when the design affects fidelity.
 Keep product-specific controls in the adapter; do not turn them into portable method criteria.
 
+## When people respond to one another
+
+For each transition, identify the record people can inspect, who may see it and what must
+happen before it is shared. Include indirect disclosures through a facilitator, a generated
+reply or a later summary. Record the agreed audience and attribution rules. If people must
+work independently, explain when that restriction ends and what can then be revealed.
+
+Trace a challenge through to the next stage. Who can question the record, decline attribution
+or accept a correction? Which version reaches the next group? Where can they see unresolved
+differences? If a person carries the record between tools, name their responsibility and how
+the receiving group can check the handoff.
+
+Two examples illustrate why the timing matters.
+
+- In [Delphi](../../methods/delphi/method.md), a panelist asks whether others also expect a
+  delay. Answering during independent elicitation could influence the estimate. Between rounds,
+  the panelist can reconsider in light of the permitted anonymous aggregate. Check that an
+  omitted minority reason can be raised without revealing who supplied it or exposing live
+  answers from the current round.
+- In an [after-action review](../../methods/after-action-review/method.md), someone disputes
+  the claim that a handoff was late. The group checks the timestamps, corrects the chronology
+  and records any remaining disagreement about the cause. A suggestion that Alex review the
+  next handoff stays unassigned until Alex accepts. Check both the correction and the
+  unaccepted suggestion in the record used at follow-up.
+
+These examples illustrate questions for an implementation review. They add no required fields
+or new criteria to either method.
+
 ## Match the claim to the check
 
 Keep the [v0.3 evidence-class limits](architecture.md#3-evidence-classes): source inspection establishes declarations; isolated execution without fresh
