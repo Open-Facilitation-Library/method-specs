@@ -248,7 +248,7 @@
     {
       "id": "mosaiclab-deliberation",
       "title": "MosaicLab Deliberation",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "status": "draft",
       "summary": "A facilitated citizens'-deliberation chain that takes a small mixed group from a clear remit, through making sense of balanced information, to recommendations refined to an 80% comfort threshold.",
       "license": "CC-BY-NC-4.0",
