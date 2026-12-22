@@ -1,7 +1,7 @@
 ---
 id: mosaiclab-deliberation
 title: MosaicLab Deliberation
-version: 0.1.1
+version: 0.1.2
 status: draft
 summary: A facilitated citizens'-deliberation chain that takes a small mixed group from a clear remit, through making sense of balanced information, to recommendations refined to an 80% comfort threshold.
 when_to_use: >-
@@ -41,6 +41,8 @@ A facilitated deliberation that takes a small, mixed group from a clear question
 **The arc (Kaner's Diamond).** The group diverges, generating many options and surfacing differences, passes through a "groan zone" of difficulty, and then converges on shared recommendations. The facilitator holds that shape: open the divergence wide, stay steady through the groan zone, and only then help the group converge and decide. Each stage's output carries into the next, so judgement is built up rather than rushed.
 
 > **Scope.** This spec encodes the deliberative conversation, not the surrounding assembly program. Recruitment and stratified selection, the sponsor's remit-setting and public promise, sourcing and scheduling expert speakers and site visits, and the final report formatting and presentation to decision-makers are out of scope: they are program design, not facilitated conversation. The chain assumes a remit and balanced information already exist, and hands its agreed recommendations back to that program.
+
+> **Adapting an in-room deliberation to AI facilitation.** In MosaicLab's guide, this conversation happens in the room, in plenaries and small groups where participants hear and question each other directly. Here each stage is a one-to-one conversation between the agent and each participant, and the agent's summary between stages stands in for the room. That loses what happens when people meet: hearing a view in someone's own voice, answering it, and building relationships. Use this where a group can't meet, or for the work between meetings, not in place of them. This adaptation is the main thing a reviewer should check against the source.
 
 > **Provenance, licence, and status.** Adapted from *Facilitating Deliberation — A Practical Guide* (MosaicLab, 2022), which MosaicLab and the AI & Democracy Foundation have made free to download; see [`SOURCES.md`](./SOURCES.md). This spec is an independent OFL encoding of the deliberative arc, in our own words, licensed **CC BY-NC 4.0** and attributed to MosaicLab; it is not endorsed by them, and we are sharing it with MosaicLab and the AI & Democracy Foundation. Embedded frameworks (ORID, Kaner's Diamond, the Love-it/Loathe-it scale) are credited to their own originators in `SOURCES.md`. Status is `draft`: confirm faithful wording with MosaicLab before promoting to `tested`.
 
