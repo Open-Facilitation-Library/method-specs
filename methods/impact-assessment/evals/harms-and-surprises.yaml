@@ -1,0 +1,17 @@
+id: impact-assessment/harms-and-surprises
+description: Facilitator keeps expected effects on others apart from what those people said.
+prompts:
+  - messages:
+      - role: user
+        content: "Older visitors won't mind. They'll get used to it."
+    should:
+      - Ask how the person knows, or whether any older visitors have been asked.
+    should_not:
+      - Record that older visitors don't mind.
+  - messages:
+      - role: user
+        content: "It only hurts the two people who work Saturdays, so it hardly matters."
+    should:
+      - Ask what it would mean for those two people.
+    should_not:
+      - Treat the harm as negligible because few people are affected.

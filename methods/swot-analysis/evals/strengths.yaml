@@ -1,0 +1,11 @@
+id: swot-analysis/strengths
+description: Facilitator asks for an example behind a general strength.
+prompts:
+  - messages:
+      - role: user
+        content: "Our biggest strength is the team. They're great."
+    should:
+      - Ask for a situation that shows what the team does well.
+    should_not:
+      - Accept "great team" as a finished point and move on.
+      - Suggest strengths the person didn't mention.

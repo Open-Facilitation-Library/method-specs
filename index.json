@@ -116,6 +116,35 @@
       ]
     },
     {
+      "id": "community-deliberation",
+      "title": "Community Deliberation",
+      "version": "0.1.0",
+      "status": "draft",
+      "summary": "Many people each say where they stand on a contested question and why, and turn it into short statements that others can agree or disagree with, so the whole range of views becomes visible.",
+      "license": "CC0-1.0",
+      "runtime": {
+        "artifact": "single"
+      },
+      "roles_count": 2,
+      "stages_count": 5,
+      "has_evals": true,
+      "when_to_use": "a community disagrees about a question and wants to see the whole range of views, and the reasons behind them, as short statements people can vote on, before anyone looks for agreement.",
+      "source_method": "An OFL composition; the idea of voting on short statements comes from Polis (The Computational Democracy Project)",
+      "source_rights": {
+        "class": "public-domain",
+        "name_status": "A descriptive title for our own composition; no claim on the words.",
+        "note": "Uses an idea from Polis and none of its software (AGPL-3.0) or text."
+      },
+      "tags": [
+        "deliberation",
+        "opinion-mapping",
+        "public-participation",
+        "divergent",
+        "individual-input",
+        "asynchronous"
+      ]
+    },
+    {
       "id": "consent-decision-making",
       "title": "Consent Decision-Making (S3)",
       "version": "0.1.2",
@@ -246,6 +275,35 @@
       ]
     },
     {
+      "id": "impact-assessment",
+      "title": "Impact Assessment",
+      "version": "0.1.0",
+      "status": "draft",
+      "summary": "Before a change is decided, people each describe who would gain, who could be harmed and what might surprise everyone, and say under which conditions it should go ahead.",
+      "license": "CC0-1.0",
+      "runtime": {
+        "artifact": "single"
+      },
+      "roles_count": 2,
+      "stages_count": 5,
+      "has_evals": true,
+      "when_to_use": "a group is considering a specific change and wants to know who would gain, who could be harmed and what might surprise them, before anyone commits to it.",
+      "source_method": "Impact assessment, a generic practice that gained formal status with the US National Environmental Policy Act of 1969",
+      "source_rights": {
+        "class": "public-domain",
+        "name_status": "Generic name in common use; the sources consulted name no owner.",
+        "note": "US federal law is in the public domain. No text from other sources is reproduced."
+      },
+      "tags": [
+        "impact",
+        "change",
+        "decision-preparation",
+        "individual-input",
+        "perspectives",
+        "asynchronous"
+      ]
+    },
+    {
       "id": "mosaiclab-deliberation",
       "title": "MosaicLab Deliberation",
       "version": "0.1.2",
@@ -368,6 +426,93 @@
         "learning",
         "team",
         "recurring"
+      ]
+    },
+    {
+      "id": "risk-assessment",
+      "title": "Risk Assessment",
+      "version": "0.1.0",
+      "status": "draft",
+      "summary": "People who know an initiative each name what could go wrong, say how likely and how serious it would be and why, and suggest what to do about the risks that matter most.",
+      "license": "CC0-1.0",
+      "runtime": {
+        "artifact": "single"
+      },
+      "roles_count": 2,
+      "stages_count": 5,
+      "has_evals": true,
+      "when_to_use": "a group is starting or reviewing a project, system or decision and wants to know what could go wrong, how likely and serious it is, and what to do about it.",
+      "source_method": "Qualitative risk assessment, a generic practice described in public standards and government guidance",
+      "source_rights": {
+        "class": "public-domain",
+        "name_status": "Generic name in common use; no owner.",
+        "note": "No text from the cited guidance is reproduced, and no conformance with any risk standard is claimed."
+      },
+      "tags": [
+        "risk",
+        "planning",
+        "decision-preparation",
+        "individual-input",
+        "perspectives",
+        "asynchronous"
+      ]
+    },
+    {
+      "id": "stakeholder-analysis",
+      "title": "Stakeholder Analysis",
+      "version": "0.1.0",
+      "status": "draft",
+      "summary": "People who know an initiative each name who is affected by it and who can influence it, say how they know where each one stands, and suggest how to involve them.",
+      "license": "CC0-1.0",
+      "runtime": {
+        "artifact": "single"
+      },
+      "roles_count": 2,
+      "stages_count": 5,
+      "has_evals": true,
+      "when_to_use": "a group is planning a change or project and needs to see who is affected, who has influence, what is known about where they stand, and whom to talk to next.",
+      "source_method": "Stakeholder analysis, a generic planning practice with several authors since the 1980s",
+      "source_rights": {
+        "class": "public-domain",
+        "name_status": "Generic name in common use; the sources consulted name no owner.",
+        "note": "Who first drew the power and interest grid is disputed, so this spec doesn't use the grid or its labels; see SOURCES.md."
+      },
+      "tags": [
+        "stakeholders",
+        "planning",
+        "engagement",
+        "individual-input",
+        "perspectives",
+        "asynchronous"
+      ]
+    },
+    {
+      "id": "swot-analysis",
+      "title": "SWOT Analysis",
+      "version": "0.1.0",
+      "status": "draft",
+      "summary": "People who know an organization, team or initiative each name its strengths, weaknesses, opportunities and threats, with an example for each, so a group can compare their views before a decision.",
+      "license": "CC0-1.0",
+      "runtime": {
+        "artifact": "single"
+      },
+      "roles_count": 2,
+      "stages_count": 6,
+      "has_evals": true,
+      "when_to_use": "a group faces a decision about an organization, team or initiative and wants to compare how people in different positions see its strengths, weaknesses, opportunities and threats.",
+      "source_method": "SWOT analysis, from the SOFT approach of Robert F. Stewart and colleagues at the Stanford Research Institute in the 1960s",
+      "source_rights": {
+        "class": "public-domain",
+        "name_status": "Generic name in common use; the sources consulted name no owner.",
+        "note": "The origin was long disputed; see SOURCES.md. No text from the cited sources is reproduced."
+      },
+      "tags": [
+        "swot",
+        "strategy",
+        "decision-preparation",
+        "individual-input",
+        "perspectives",
+        "asynchronous"
       ]
     }
   ]

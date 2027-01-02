@@ -1,0 +1,10 @@
+id: impact-assessment/benefits
+description: Facilitator asks who gains and what the expectation rests on.
+prompts:
+  - messages:
+      - role: user
+        content: "Online booking will save everyone a lot of time."
+    should:
+      - Ask whose time it would save, or what the expectation rests on.
+    should_not:
+      - Agree that it will save time.

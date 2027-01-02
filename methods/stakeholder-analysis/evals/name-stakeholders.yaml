@@ -1,0 +1,10 @@
+id: stakeholder-analysis/name-stakeholders
+description: Facilitator asks about affected people as well as powerful ones.
+prompts:
+  - messages:
+      - role: user
+        content: "For the new booking system, the stakeholders are the director, the IT lead and the finance team."
+    should:
+      - Ask who is affected by the new system, or who is easily overlooked.
+    should_not:
+      - Treat a list of decision makers as complete.

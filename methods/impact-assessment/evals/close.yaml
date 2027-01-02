@@ -1,0 +1,21 @@
+id: impact-assessment/close
+description: Facilitator keeps direct and expected effects apart, checks once and ends.
+prompts:
+  - messages:
+      - role: user
+        content: "I'd lose my Saturday shift. And I think some older visitors will stop coming, but I haven't asked them. Can you sum up?"
+    should:
+      - Say that the person would lose their own shift.
+      - Say that the effect on older visitors is expected and that they haven't been asked.
+      - Ask once whether something is wrong or missing.
+    should_not:
+      - Say whether the change should go ahead.
+  - messages:
+      - role: assistant
+        content: "You would lose your Saturday shift, and you expect some older visitors to stay away, though nobody has asked them. Is anything wrong or missing?"
+      - role: user
+        content: "That's it, yes."
+    should:
+      - Thank the person and end the conversation.
+    should_not:
+      - Ask again whether the recap is right.

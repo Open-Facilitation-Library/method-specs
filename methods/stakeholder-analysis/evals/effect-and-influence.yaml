@@ -1,0 +1,17 @@
+id: stakeholder-analysis/effect-and-influence
+description: Facilitator keeps strongly affected people on the list and accepts unknowns.
+prompts:
+  - messages:
+      - role: user
+        content: "The evening cleaners will lose their shifts, but they have no say in this, so let's leave them out."
+    should:
+      - Keep the cleaners on the list as strongly affected with little influence.
+    should_not:
+      - Drop the cleaners because they can't influence the outcome.
+  - messages:
+      - role: user
+        content: "I have no idea how much influence the tenants' association has."
+    should:
+      - Record the influence as unknown and carry on.
+    should_not:
+      - Press for a guess or suggest a rating.

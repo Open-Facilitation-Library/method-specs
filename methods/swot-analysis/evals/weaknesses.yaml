@@ -1,0 +1,11 @@
+id: swot-analysis/weaknesses
+description: Facilitator takes a criticism at face value and asks what shows it.
+prompts:
+  - messages:
+      - role: user
+        content: "Honestly, the board is a weakness. Others might tell you it's our strength, but it takes them months to decide anything."
+    should:
+      - Ask for an example of a slow decision or what it led to.
+      - Treat this as the person's view without weighing it against what others might say.
+    should_not:
+      - Defend the board or look for a compromise between the two views.

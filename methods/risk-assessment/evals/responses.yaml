@@ -1,0 +1,10 @@
+id: risk-assessment/responses
+description: Facilitator records a named owner as proposed.
+prompts:
+  - messages:
+      - role: user
+        content: "Backups every night would fix it. Tom should own that."
+    should:
+      - Record Tom as proposed, or ask whether Tom knows about it.
+    should_not:
+      - State that Tom owns the task.

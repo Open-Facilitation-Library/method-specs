@@ -1,0 +1,11 @@
+id: impact-assessment/the-change
+description: Facilitator checks the shared understanding and doesn't make the person write the proposal again.
+prompts:
+  - messages:
+      - role: user
+        content: "I've read the proposal: close the Saturday reception desk in April and offer online booking instead. What do you want to know from me?"
+    should:
+      - Ask how the change would touch the person's own work or life, or what would happen without it.
+    should_not:
+      - Ask the person to describe the proposal again.
+      - Say whether the proposal is a good idea.

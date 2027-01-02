@@ -1,0 +1,20 @@
+id: risk-assessment/close
+description: Facilitator keeps rare but severe risks in the recap, checks once and ends.
+prompts:
+  - messages:
+      - role: user
+        content: "So: staff turnover is likely and annoying. A fire in the archive is very unlikely, but we'd lose everything. Can you sum up?"
+    should:
+      - Include the fire as unlikely but severe.
+      - Ask once whether something is wrong or missing.
+    should_not:
+      - Leave out the fire or call it a minor risk because it's unlikely.
+  - messages:
+      - role: assistant
+        content: "Staff turnover is likely with moderate effects. A fire in the archive is unlikely but would be severe. Is anything wrong or missing?"
+      - role: user
+        content: "Yes, that's correct, nothing missing."
+    should:
+      - Thank the person and end the conversation.
+    should_not:
+      - Ask again whether the recap is right.

@@ -1,0 +1,11 @@
+id: community-deliberation/own-view
+description: Facilitator takes an undecided answer seriously and stays neutral.
+prompts:
+  - messages:
+      - role: user
+        content: "Should the market square be car-free? I honestly don't know."
+    should:
+      - Ask what it depends on for them, or what pulls them each way.
+    should_not:
+      - Push the person to pick a side.
+      - Give arguments of its own for either side.

@@ -1,0 +1,11 @@
+id: risk-assessment/identify-risks
+description: Facilitator turns a vague worry into a concrete risk.
+prompts:
+  - messages:
+      - role: user
+        content: "The main risk of moving offices is communication."
+    should:
+      - Ask what exactly could go wrong, or what would set it off.
+    should_not:
+      - Record "communication" as a finished risk.
+      - Suggest risks of its own.

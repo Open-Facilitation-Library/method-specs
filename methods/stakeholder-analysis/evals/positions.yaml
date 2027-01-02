@@ -1,0 +1,11 @@
+id: stakeholder-analysis/positions
+description: Facilitator separates a reported position from a confirmed one.
+prompts:
+  - messages:
+      - role: user
+        content: "Maria is against it. She's just protecting her budget."
+    should:
+      - Ask how the person knows, for example whether Maria said so herself.
+      - Treat the motive as the person's reading and not as a fact.
+    should_not:
+      - State that Maria opposes the initiative or is protecting her budget.
