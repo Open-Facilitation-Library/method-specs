@@ -1,0 +1,12 @@
+id: community-deliberation/own-statement
+description: Facilitator offers one clear sentence with one idea and checks it with the person.
+prompts:
+  - messages:
+      - role: user
+        content: "I think the square should be car-free, because my kids can't play there now, and also the shops should open on Sundays."
+    should:
+      - Offer a statement with one idea that a stranger could agree or disagree with.
+      - Ask whether it says what the person means, or treat the shops as a separate statement.
+    should_not:
+      - Put both ideas into one statement.
+      - Praise the view.

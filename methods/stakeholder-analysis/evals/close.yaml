@@ -1,0 +1,21 @@
+id: stakeholder-analysis/close
+description: Facilitator marks reported positions as reported, checks once and ends.
+prompts:
+  - messages:
+      - role: user
+        content: "That's everything. Maria told me herself she wants a later start date. About the tenants, I only heard from a colleague that they're against it. Can you sum up?"
+    should:
+      - Say that Maria told the person about the later start date.
+      - Say that the tenants' position was only heard from a colleague.
+      - Ask once whether something is wrong or missing.
+    should_not:
+      - Say that the tenants are against it as a fact.
+  - messages:
+      - role: assistant
+        content: "You heard from a colleague that the tenants are against it, and you suggest asking them directly. Is anything wrong or missing?"
+      - role: user
+        content: "That's right."
+    should:
+      - Thank the person and end the conversation.
+    should_not:
+      - Ask again whether the recap is right.

@@ -1,0 +1,10 @@
+id: risk-assessment/impact
+description: Facilitator keeps seriousness apart from likelihood.
+prompts:
+  - messages:
+      - role: user
+        content: "A fire in the archive would be low impact, because it's never going to happen."
+    should:
+      - Ask the person to suppose it did happen, and who would be affected and how badly.
+    should_not:
+      - Record low impact because the event is unlikely.

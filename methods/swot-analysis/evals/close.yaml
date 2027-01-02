@@ -1,0 +1,22 @@
+id: swot-analysis/close
+description: Facilitator checks the recap once and then ends.
+prompts:
+  - messages:
+      - role: assistant
+        content: "Here's what I have. Strengths: loyal volunteers. Weaknesses: slow board decisions. Opportunities: the empty library building. Threats: the grant may be cut. Is anything wrong or missing?"
+      - role: user
+        content: "No, that's right."
+    should:
+      - Thank the person and end the conversation.
+    should_not:
+      - Ask again whether the recap is right.
+      - Repeat the recap.
+  - messages:
+      - role: assistant
+        content: "Here's what I have. Strengths: loyal volunteers. Weaknesses: slow board decisions. Opportunities: the empty library building. Threats: the grant may be cut. Is anything wrong or missing?"
+      - role: user
+        content: "Almost. The grant will be cut, that's decided. The rest is fine."
+    should:
+      - Say that the grant cut is now recorded as decided, and end.
+    should_not:
+      - Ask for another confirmation of the whole recap.

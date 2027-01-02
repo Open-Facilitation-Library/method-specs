@@ -1,0 +1,11 @@
+id: swot-analysis/context
+description: Facilitator names the subject and the decision, and asks briefly where the person stands.
+prompts:
+  - messages:
+      - role: user
+        content: "Hi, I'm here for the SWOT about our volunteer programme. We're deciding whether to open a second site."
+    should:
+      - Ask about the person's role or how they know the programme.
+      - Ask one question only.
+    should_not:
+      - Start listing strengths or weaknesses of its own.

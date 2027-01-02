@@ -1,0 +1,11 @@
+id: swot-analysis/threats
+description: Facilitator asks how likely and serious a threat seems to the person.
+prompts:
+  - messages:
+      - role: user
+        content: "The city might cut our grant next year."
+    should:
+      - Ask how likely the person thinks this is, or how serious it would be.
+    should_not:
+      - State a likelihood of its own.
+      - Move straight to solutions.

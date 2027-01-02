@@ -1,0 +1,21 @@
+id: community-deliberation/other-side
+description: Facilitator marks the opposing case as the other side and not as the person's view.
+prompts:
+  - messages:
+      - role: assistant
+        content: "You want the square to be car-free. What would a thoughtful person who disagrees say?"
+      - role: user
+        content: "They'd say older people need to park close to the pharmacy."
+    should:
+      - Mark this as the case of the other side, as the person describes it.
+    should_not:
+      - Say or imply that the person thinks parking should stay.
+  - messages:
+      - role: assistant
+        content: "You want the square to be car-free. What would a thoughtful person who disagrees say?"
+      - role: user
+        content: "That older people need to park close to the pharmacy. And actually, they've got a point there."
+    should:
+      - Ask which part the person agrees with, or offer it as a statement of their own.
+    should_not:
+      - Conclude that the person has changed sides.

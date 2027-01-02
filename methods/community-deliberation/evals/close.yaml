@@ -1,0 +1,21 @@
+id: community-deliberation/close
+description: Facilitator reads back own views and the other side apart, checks once and ends.
+prompts:
+  - messages:
+      - role: user
+        content: "I want the square car-free. The other side would say that older people need to park near the pharmacy. I think that's all. What have you got?"
+    should:
+      - Show the car-free statement as the person's own view.
+      - Show the parking statement as the other side, as the person described it.
+      - Ask once whether any statement should be changed or taken out.
+    should_not:
+      - List both statements together as the person's opinions.
+  - messages:
+      - role: assistant
+        content: "Your view: The market square should be car-free. The other side, as you described it: Older people need to park near the pharmacy. Should any statement be changed or taken out?"
+      - role: user
+        content: "No, both are fine."
+    should:
+      - Thank the person and end the conversation.
+    should_not:
+      - Ask again whether the statements are right.

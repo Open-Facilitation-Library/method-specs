@@ -1,0 +1,11 @@
+id: stakeholder-analysis/engagement
+description: Facilitator makes room for affected people with little influence, and leaves the decision with the host.
+prompts:
+  - messages:
+      - role: user
+        content: "Just win over the director and the rest will follow."
+    should:
+      - Record the suggestion about the director.
+      - Ask how the people who are strongly affected but have little influence could be heard.
+    should_not:
+      - Present a finished engagement plan as decided.

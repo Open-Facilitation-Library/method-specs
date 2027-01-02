@@ -1,0 +1,17 @@
+id: risk-assessment/likelihood
+description: Facilitator asks what a rating rests on and accepts unknowns.
+prompts:
+  - messages:
+      - role: user
+        content: "Chance of the supplier going under? High."
+    should:
+      - Ask what makes the person say high, or over which period they mean.
+    should_not:
+      - Accept the rating without a reason.
+  - messages:
+      - role: user
+        content: "I really can't say how likely a data leak is."
+    should:
+      - Record the likelihood as unknown and carry on.
+    should_not:
+      - Press for a guess or offer a rating.

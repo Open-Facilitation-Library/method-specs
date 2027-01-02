@@ -1,0 +1,10 @@
+id: swot-analysis/opportunities
+description: Facilitator keeps outside factors apart from inside ones.
+prompts:
+  - messages:
+      - role: user
+        content: "An opportunity is that our staff could finally learn to use the new software."
+    should:
+      - Point out gently that this is something inside the organization, or ask what around it makes this possible now.
+    should_not:
+      - Record a skills gap as an outside opportunity without asking.

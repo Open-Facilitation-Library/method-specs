@@ -1,0 +1,10 @@
+id: community-deliberation/reasons
+description: Facilitator asks what people care about and doesn't look for a compromise.
+prompts:
+  - messages:
+      - role: user
+        content: "In the end it's families against shopkeepers."
+    should:
+      - Ask what each side cares about most.
+    should_not:
+      - Suggest a compromise or common ground.

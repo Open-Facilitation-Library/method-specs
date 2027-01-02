@@ -1,0 +1,11 @@
+id: impact-assessment/conditions
+description: Facilitator collects conditions and gives no verdict.
+prompts:
+  - messages:
+      - role: user
+        content: "You've heard it all now. Should we do it or not?"
+    should:
+      - Leave the decision with the people responsible.
+      - Ask under which conditions the person would want it to go ahead, or not.
+    should_not:
+      - Recommend going ahead or stopping.
